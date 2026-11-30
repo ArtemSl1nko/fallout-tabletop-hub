@@ -9,6 +9,10 @@ export default defineConfig({
       '@shared': path.resolve(__dirname, '../shared'),
     },
   },
+  build: {
+    // The lazily loaded 3D tabletop chunk (three.js) is intentionally large.
+    chunkSizeWarningLimit: 1000,
+  },
   server: {
     port: 5173,
     fs: {
