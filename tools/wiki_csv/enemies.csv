@@ -1,0 +1,36 @@
+id,name,level,category,vulnerableZones,hitsToDefeat,damage,traits,xpReward,capsReward,lootRewardCount,spriteKey
+enemy_brotherhood_paladin_the_capital_wasteland,Brotherhood paladin,1,human,torso|legs,1,1,ranged,1,0,1,enemy_brotherhood_paladin_the_capital_wasteland
+enemy_brotherhood_paladin_rise_of_the_master,Brotherhood paladin,2,human,head|legs,2,2,armored|ranged,2,0,0,enemy_brotherhood_paladin_rise_of_the_master
+enemy_railroad_member_the_commonwealth,Railroad member,1,human,head|legs,1,1,aggressive,1,0,0,enemy_railroad_member_the_commonwealth
+enemy_rebel_slave_the_pitt,Rebel slave,1,human,torso,1,1,aggressive,1,0,0,enemy_rebel_slave_the_pitt
+enemy_enclave_soldier_the_capital_wasteland,Enclave soldier,1,human,head|torso,1,1,aggressive|ranged,1,0,0,enemy_enclave_soldier_the_capital_wasteland
+enemy_enclave_soldier_new_california,Enclave soldier,2,human,torso,2,2,aggressive|armored,2,0,0,enemy_enclave_soldier_new_california
+enemy_slaver_the_pitt,Slaver,1,human,head|torso,1,1,ranged,1,0,1,enemy_slaver_the_pitt
+enemy_synth_the_commonwealth,Synth,2,synth,torso,2,2,armored|ranged,2,0,1,enemy_synth_the_commonwealth
+enemy_unity_acolyte_rise_of_the_master,Unity Acolyte,1,human,head|torso,1,1,aggressive|irradiated,1,0,0,enemy_unity_acolyte_rise_of_the_master
+enemy_bloatfly,Bloatfly,1,creature,head|torso,1,1,ranged,1,0,0,enemy_bloatfly
+enemy_bloodbug,Bloodbug,1,creature,torso|legs,1,1,irradiated,1,0,0,enemy_bloodbug
+enemy_feral_ghoul,Feral ghoul,2,ghoul,head|torso|legs,2,2,aggressive,2,0,0,enemy_feral_ghoul
+enemy_fire_ant,Fire ant,2,creature,head|torso,2,2,ranged,2,0,0,enemy_fire_ant
+enemy_mole_rat,Mole rat,1,creature,torso,1,1,retreat,1,0,0,enemy_mole_rat
+enemy_radroach,Radroach,1,creature,torso|legs,1,1,irradiated,1,0,0,enemy_radroach
+enemy_radscorpion,Radscorpion,1,creature,torso|legs,1,1,aggressive|retreat,1,0,0,enemy_radscorpion
+enemy_stingwing,Stingwing,2,creature,head|torso,2,2,,2,0,0,enemy_stingwing
+enemy_acolyte,Acolyte,2,human,head|torso,2,2,retreat,2,2,0,enemy_acolyte
+enemy_bounty_hunter,Bounty hunter,2,human,torso|legs,2,2,ranged,2,0,1,enemy_bounty_hunter
+enemy_looter,Looter,1,human,legs,1,1,retreat,1,0,1,enemy_looter
+enemy_raider_psycho,Raider psycho,2,human,torso|legs,2,2,aggressive,2,0,1,enemy_raider_psycho
+enemy_raider_scum,Raider scum,1,human,head|torso,1,1,armored|ranged,1,0,0,enemy_raider_scum
+enemy_regulator,Regulator,2,human,torso|legs,2,2,ranged,2,0,1,enemy_regulator
+enemy_deathclaw,Deathclaw,3,creature,torso,3,3,aggressive,3,0,1,enemy_deathclaw
+enemy_glowing_one,Glowing one,2,ghoul,head,2,2,aggressive|irradiated,2,0,0,enemy_glowing_one
+enemy_mirelurk_queen,Mirelurk Queen,3,creature,head|legs,3,3,armored|irradiated,3,0,0,enemy_mirelurk_queen
+enemy_yao_guai,Yao guai,2,creature,torso,2,2,aggressive|armored,2,0,0,enemy_yao_guai
+enemy_mister_gutsy,Mister Gutsy,2,robot,torso,2,2,ranged,2,0,0,enemy_mister_gutsy
+enemy_protectron_medic,Protectron medic,2,robot,torso,2,2,armored,2,0,1,enemy_protectron_medic
+enemy_robobrain,Robobrain,2,robot,torso,2,2,aggressive|ranged,2,0,0,enemy_robobrain
+enemy_sentry_bot,Sentry bot,3,robot,torso,3,3,aggressive|ranged,3,0,0,enemy_sentry_bot
+enemy_super_mutant_behemoth,Super mutant behemoth,3,super_mutant,head|torso,3,3,,3,3,0,enemy_super_mutant_behemoth
+enemy_super_mutant_brute,Super mutant brute,3,super_mutant,torso,3,3,aggressive,3,0,1,enemy_super_mutant_brute
+enemy_super_mutant_overlord,Super mutant overlord,3,super_mutant,head,3,3,,3,0,1,enemy_super_mutant_overlord
+enemy_super_mutant_skirmisher,Super mutant skirmisher,3,super_mutant,head|torso,3,3,ranged,3,0,1,enemy_super_mutant_skirmisher

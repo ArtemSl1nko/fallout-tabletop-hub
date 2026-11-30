@@ -1,0 +1,25 @@
+{
+  "name": "fallout-tabletop-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multiplayer Fallout: The Board Game (Atomic Bonds) & Texas Hold'em Lobby Hub",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n SERVER,CLIENT -c green,yellow \"npm --workspace=server run dev\" \"npm --workspace=client run dev\"",
+    "build": "npm --workspace=server run build && npm --workspace=client run build",
+    "start": "npm --workspace=server run start",
+    "typecheck": "npm --workspace=server run typecheck && npm --workspace=client run typecheck",
+    "import:cards": "node tools/importCards.js",
+    "validate:data": "node tools/importCards.js --type validate"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

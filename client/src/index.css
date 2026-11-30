@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100vh;
+    background-color: #1c1510;
+    color: #f3ead8;
+  }
+}
+
+/* Tactile Wooden Desk & Neoprene Playmat Surface */
+.tabletop-surface {
+  background-color: #241a12;
+  background-image:
+    radial-gradient(ellipse at 50% 35%, rgba(74, 62, 48, 0.32) 0%, rgba(22, 16, 11, 0.85) 100%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 224, 180, 0.015) 0px,
+      rgba(255, 224, 180, 0.015) 2px,
+      rgba(0, 0, 0, 0.04) 2px,
+      rgba(0, 0, 0, 0.04) 6px
+    );
+}
+
+.playmat-felt {
+  background-color: #2d2821;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(92, 80, 62, 0.25) 0%, rgba(28, 24, 19, 0.75) 100%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  border: 3px solid #4d3c2b;
+  box-shadow:
+    inset 0 0 40px rgba(0, 0, 0, 0.65),
+    0 12px 32px rgba(0, 0, 0, 0.65);
+}
+
+/* Thick Cardboard Player Board / Plaque */
+.cardboard-board {
+  background: linear-gradient(170deg, #3b3329 0%, #2a241d 100%);
+  border: 2px solid #6b563c;
+  border-bottom-width: 5px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 232, 195, 0.14),
+    0 10px 26px rgba(0, 0, 0, 0.6);
+}
+
+/* Aged Linen Parchment Card */
+.parchment-card {
+  background-color: #efe3c8;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.45) 0%, transparent 55%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(110, 82, 46, 0.025) 0px,
+      rgba(110, 82, 46, 0.025) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  color: #241c14;
+  border: 2px solid #8c7049;
+  border-bottom-width: 4px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+}
+
+/* Dark Brushed Steel FFG Card Back */
+.steel-card {
+  background: linear-gradient(145deg, #343d3a 0%, #202624 100%);
+  border: 2px solid #62706b;
+  border-bottom-width: 4px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.55);
+}
+
+/* Cardboard Flip Reveal Animation for Hex Tiles */
+@keyframes tileReveal {
+  0% {
+    transform: scaleX(0.12) scaleY(0.94);
+    filter: brightness(1.35);
+  }
+  55% {
+    transform: scaleX(1.06) scaleY(1.03);
+    filter: brightness(1.1);
+  }
+  100% {
+    transform: scaleX(1) scaleY(1);
+    filter: brightness(1);
+  }
+}
+
+.animate-tile-reveal {
+  animation: tileReveal 0.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Card Deal Animation */
+@keyframes cardDeal {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.86);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-card-deal {
+  animation: cardDeal 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* 3D V.A.T.S. Die Tumble Animation */
+@keyframes diceTumble {
+  0% {
+    transform: perspective(500px) rotateX(0deg) rotateY(0deg) scale(1);
+  }
+  30% {
+    transform: perspective(500px) rotateX(190deg) rotateY(120deg) scale(1.12) translateY(-10px);
+  }
+  70% {
+    transform: perspective(500px) rotateX(340deg) rotateY(260deg) scale(1.05);
+  }
+  100% {
+    transform: perspective(500px) rotateX(360deg) rotateY(360deg) scale(1);
+  }
+}
+
+.animate-dice-tumble {
+  animation: diceTumble 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Newly Spawned Map Token Pop-In */
+@keyframes tokenPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.25) translateY(-14px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.14) translateY(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-token-pop {
+  animation: tokenPop 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Reachable Move / Explore Hex Glow */
+@keyframes hexPulse {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 8px rgba(242, 190, 73, 0.55));
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(255, 224, 112, 0.95));
+  }
+}
+
+.animate-hex-pulse {
+  animation: hexPulse 1.5s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1c1510;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6b563c;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d49b38;
+}

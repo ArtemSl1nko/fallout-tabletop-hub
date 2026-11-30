@@ -1,0 +1,548 @@
+[
+  {
+    "id": "scenario_commonwealth",
+    "name": "Содружество",
+    "expansion": "base",
+    "supportsCoop": true,
+    "supportsCompetitive": true,
+    "recommendedPlayers": [
+      1,
+      4
+    ],
+    "description": "Базовый сценарий в окрестностях Бостона: Подземка (Звезда) против Института (Щит). Поддерживает кооператив Atomic Bonds.",
+    "factions": [
+      {
+        "id": "railroad",
+        "name": "Подземка",
+        "symbol": "star",
+        "startPosition": 0,
+        "maxPosition": 10,
+        "loyalBonusDescription": "Поддержка союзной фракции «Подземка».",
+        "hostilePenaltyDescription": "Угроза захвата Пустоши фракцией «Подземка»."
+      },
+      {
+        "id": "institute",
+        "name": "Институт",
+        "symbol": "shield",
+        "startPosition": 0,
+        "maxPosition": 10,
+        "loyalBonusDescription": "Поддержка союзной фракции «Институт».",
+        "hostilePenaltyDescription": "Угроза захвата Пустоши фракцией «Институт»."
+      }
+    ],
+    "initialQuestIds": [
+      "014"
+    ],
+    "coopShieldTarget": 12,
+    "hostilePowerMax": 10,
+    "startingTileCoord": {
+      "q": 0,
+      "r": 0
+    },
+    "mapLayout": [
+      {
+        "q": 0,
+        "r": 0,
+        "tileId": "tile_crossroads_camp",
+        "tier": "crossroads",
+        "isRevealed": true,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": 0,
+        "tileId": "tile_diamond_city",
+        "tier": "green",
+        "isRevealed": true,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": 1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 1,
+        "tileId": "tile_c_i_t_ruins",
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": -1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 0,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      }
+    ],
+    "initialEnemies": [
+      {
+        "enemyId": "enemy_brotherhood_paladin_the_capital_wasteland",
+        "q": 0,
+        "r": 1
+      },
+      {
+        "enemyId": "enemy_radroach",
+        "q": 1,
+        "r": -1
+      }
+    ]
+  },
+  {
+    "id": "scenario_capital_wasteland",
+    "name": "Столичная Пустошь",
+    "expansion": "base",
+    "supportsCoop": true,
+    "supportsCompetitive": true,
+    "recommendedPlayers": [
+      1,
+      4
+    ],
+    "description": "Базовый сценарий в руинах Вашингтона: Братство Стали (Звезда) против Анклава (Щит). Поддерживает кооператив Atomic Bonds.",
+    "factions": [
+      {
+        "id": "bos",
+        "name": "Братство Стали",
+        "symbol": "star",
+        "startPosition": 0,
+        "maxPosition": 10,
+        "loyalBonusDescription": "Поддержка союзной фракции «Братство Стали».",
+        "hostilePenaltyDescription": "Угроза захвата Пустоши фракцией «Братство Стали»."
+      },
+      {
+        "id": "enclave",
+        "name": "Анклав",
+        "symbol": "shield",
+        "startPosition": 0,
+        "maxPosition": 10,
+        "loyalBonusDescription": "Поддержка союзной фракции «Анклав».",
+        "hostilePenaltyDescription": "Угроза захвата Пустоши фракцией «Анклав»."
+      }
+    ],
+    "initialQuestIds": [
+      "044"
+    ],
+    "coopShieldTarget": 12,
+    "hostilePowerMax": 10,
+    "startingTileCoord": {
+      "q": 0,
+      "r": 0
+    },
+    "mapLayout": [
+      {
+        "q": 0,
+        "r": 0,
+        "tileId": "tile_crossroads_camp",
+        "tier": "crossroads",
+        "isRevealed": true,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": 0,
+        "tileId": "tile_megaton",
+        "tier": "green",
+        "isRevealed": true,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": 1,
+        "tileId": "tile_the_wreck",
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 1,
+        "tileId": "tile_project_purity",
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 0,
+        "tileId": "tile_vault_84",
+        "tier": "vault",
+        "isRevealed": false,
+        "rotation": 0
+      }
+    ],
+    "initialEnemies": [
+      {
+        "enemyId": "enemy_enclave_soldier_the_capital_wasteland",
+        "q": 0,
+        "r": 1
+      },
+      {
+        "enemyId": "enemy_super_mutant_brute",
+        "q": -1,
+        "r": 1
+      }
+    ]
+  },
+  {
+    "id": "scenario_far_harbor",
+    "name": "Фар-Харбор",
+    "expansion": "base",
+    "supportsCoop": true,
+    "supportsCompetitive": true,
+    "recommendedPlayers": [
+      1,
+      4
+    ],
+    "description": "Базовый сценарий на туманном острове: Жители Фар-Харбора (Звезда) против Детей Атома (Щит).",
+    "factions": [
+      {
+        "id": "far_harbor",
+        "name": "Жители Фар-Харбора",
+        "symbol": "star",
+        "startPosition": 0,
+        "maxPosition": 10,
+        "loyalBonusDescription": "Поддержка союзной фракции «Жители Фар-Харбора».",
+        "hostilePenaltyDescription": "Угроза захвата Пустоши фракцией «Жители Фар-Харбора»."
+      },
+      {
+        "id": "children_of_atom",
+        "name": "Дети Атома",
+        "symbol": "shield",
+        "startPosition": 0,
+        "maxPosition": 10,
+        "loyalBonusDescription": "Поддержка союзной фракции «Дети Атома».",
+        "hostilePenaltyDescription": "Угроза захвата Пустоши фракцией «Дети Атома»."
+      }
+    ],
+    "initialQuestIds": [
+      "029"
+    ],
+    "coopShieldTarget": 12,
+    "hostilePowerMax": 10,
+    "startingTileCoord": {
+      "q": 0,
+      "r": 0
+    },
+    "mapLayout": [
+      {
+        "q": 0,
+        "r": 0,
+        "tileId": "tile_crossroads_camp",
+        "tier": "crossroads",
+        "isRevealed": true,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": 0,
+        "tileId": "tile_far_harbor",
+        "tier": "green",
+        "isRevealed": true,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": 1,
+        "tileId": "tile_acadia",
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 1,
+        "tileId": "tile_the_nucleus",
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      }
+    ],
+    "initialEnemies": [
+      {
+        "enemyId": "enemy_glowing_one",
+        "q": -1,
+        "r": 1
+      },
+      {
+        "enemyId": "enemy_feral_ghoul",
+        "q": 0,
+        "r": 1
+      }
+    ]
+  },
+  {
+    "id": "scenario_the_pitt",
+    "name": "Питт",
+    "expansion": "base",
+    "supportsCoop": true,
+    "supportsCompetitive": true,
+    "recommendedPlayers": [
+      1,
+      4
+    ],
+    "description": "Базовый сценарий в промышленных руинах Питтсбурга: Рабы Питта (Звезда) против Рейдеров Питта (Щит).",
+    "factions": [
+      {
+        "id": "pitt_slaves",
+        "name": "Рабы Питта",
+        "symbol": "star",
+        "startPosition": 0,
+        "maxPosition": 10,
+        "loyalBonusDescription": "Поддержка союзной фракции «Рабы Питта».",
+        "hostilePenaltyDescription": "Угроза захвата Пустоши фракцией «Рабы Питта»."
+      },
+      {
+        "id": "pitt_raiders",
+        "name": "Рейдеры Питта",
+        "symbol": "shield",
+        "startPosition": 0,
+        "maxPosition": 10,
+        "loyalBonusDescription": "Поддержка союзной фракции «Рейдеры Питта».",
+        "hostilePenaltyDescription": "Угроза захвата Пустоши фракцией «Рейдеры Питта»."
+      }
+    ],
+    "initialQuestIds": [
+      "quest_into_the_pitt"
+    ],
+    "coopShieldTarget": 12,
+    "hostilePowerMax": 10,
+    "startingTileCoord": {
+      "q": 0,
+      "r": 0
+    },
+    "mapLayout": [
+      {
+        "q": 0,
+        "r": 0,
+        "tileId": "tile_crossroads_camp",
+        "tier": "crossroads",
+        "isRevealed": true,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": 0,
+        "tileId": "tile_ashbury_road",
+        "tier": "green",
+        "isRevealed": true,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": 1,
+        "tileId": "tile_the_mill",
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 1,
+        "tileId": "tile_haven",
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      }
+    ],
+    "initialEnemies": [
+      {
+        "enemyId": "enemy_slaver_the_pitt",
+        "q": 0,
+        "r": 1
+      },
+      {
+        "enemyId": "enemy_raider_scum",
+        "q": 1,
+        "r": 0
+      }
+    ]
+  },
+  {
+    "id": "scenario_arroyo",
+    "name": "Арройо (Кооператив)",
+    "expansion": "new_california",
+    "supportsCoop": true,
+    "supportsCompetitive": false,
+    "recommendedPlayers": [
+      1,
+      4
+    ],
+    "description": "Кооперативный сценарий дополнения «Новая Калифорния»: защита Арройо от наступления Анклава.",
+    "factions": [
+      {
+        "id": "arroyo_defenders",
+        "name": "Арройо и НКР",
+        "symbol": "star",
+        "startPosition": 0,
+        "maxPosition": 10,
+        "loyalBonusDescription": "Поддержка союзной фракции «Арройо и НКР».",
+        "hostilePenaltyDescription": "Угроза захвата Пустоши фракцией «Арройо и НКР»."
+      },
+      {
+        "id": "enclave_nc",
+        "name": "Анклав",
+        "symbol": "shield",
+        "startPosition": 0,
+        "maxPosition": 10,
+        "loyalBonusDescription": "Поддержка союзной фракции «Анклав».",
+        "hostilePenaltyDescription": "Угроза захвата Пустоши фракцией «Анклав»."
+      }
+    ],
+    "initialQuestIds": [
+      "044"
+    ],
+    "coopShieldTarget": 12,
+    "hostilePowerMax": 10,
+    "startingTileCoord": {
+      "q": 0,
+      "r": 0
+    },
+    "mapLayout": [
+      {
+        "q": 0,
+        "r": 0,
+        "tileId": "tile_arroyo",
+        "tier": "crossroads",
+        "isRevealed": true,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": 0,
+        "tileId": "tile_new_california_republic",
+        "tier": "green",
+        "isRevealed": true,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": 1,
+        "tileId": "tile_desert_wasteland",
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 1,
+        "tileId": "tile_poseidon_oil_rig",
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      }
+    ],
+    "initialEnemies": [
+      {
+        "enemyId": "enemy_enclave_soldier_new_california",
+        "q": -1,
+        "r": 1
+      },
+      {
+        "enemyId": "enemy_radscorpion",
+        "q": 0,
+        "r": 1
+      }
+    ]
+  },
+  {
+    "id": "scenario_rise_of_the_master",
+    "name": "Возвышение Создателя",
+    "expansion": "new_california",
+    "supportsCoop": true,
+    "supportsCompetitive": true,
+    "recommendedPlayers": [
+      1,
+      4
+    ],
+    "description": "Сценарий дополнения «Новая Калифорния»: Братство Стали (Звезда) против Единства Создателя (Щит).",
+    "factions": [
+      {
+        "id": "bos_nc",
+        "name": "Братство Стали",
+        "symbol": "star",
+        "startPosition": 0,
+        "maxPosition": 10,
+        "loyalBonusDescription": "Поддержка союзной фракции «Братство Стали».",
+        "hostilePenaltyDescription": "Угроза захвата Пустоши фракцией «Братство Стали»."
+      },
+      {
+        "id": "unity",
+        "name": "Единство",
+        "symbol": "shield",
+        "startPosition": 0,
+        "maxPosition": 10,
+        "loyalBonusDescription": "Поддержка союзной фракции «Единство».",
+        "hostilePenaltyDescription": "Угроза захвата Пустоши фракцией «Единство»."
+      }
+    ],
+    "initialQuestIds": [
+      "014"
+    ],
+    "coopShieldTarget": 12,
+    "hostilePowerMax": 10,
+    "startingTileCoord": {
+      "q": 0,
+      "r": 0
+    },
+    "mapLayout": [
+      {
+        "q": 0,
+        "r": 0,
+        "tileId": "tile_deadend_crossing",
+        "tier": "crossroads",
+        "isRevealed": true,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": 0,
+        "tileId": "tile_the_hub",
+        "tier": "green",
+        "isRevealed": true,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": 1,
+        "tileId": "tile_lost_hills_bunker",
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 1,
+        "tileId": "tile_the_cathedral",
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      }
+    ],
+    "initialEnemies": [
+      {
+        "enemyId": "enemy_unity_acolyte_rise_of_the_master",
+        "q": -1,
+        "r": 1
+      },
+      {
+        "enemyId": "enemy_brotherhood_paladin_rise_of_the_master",
+        "q": 0,
+        "r": 1
+      }
+    ]
+  }
+]

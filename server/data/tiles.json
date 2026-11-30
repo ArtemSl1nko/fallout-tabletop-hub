@@ -1,0 +1,1146 @@
+[
+  {
+    "id": "tile_acadia",
+    "name": "Акадия",
+    "tier": "red",
+    "terrain": "difficult",
+    "radiationAmount": 0,
+    "moveCost": 2,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Акадия",
+      "encounterDeck": "settlement",
+      "questIconTag": "acadia"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_airship",
+    "name": "Дирижабль Братства",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Дирижабль Братства",
+      "encounterDeck": "settlement",
+      "questIconTag": "airship"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_ashbury_road",
+    "name": "Эшбери-роуд",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Эшбери-роуд",
+      "encounterDeck": "settlement",
+      "questIconTag": "ashbury_road"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_bomb",
+    "name": "Атомная бомба",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Атомная бомба",
+      "encounterDeck": "settlement",
+      "questIconTag": "the_bomb"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_bridge",
+    "name": "Мост",
+    "tier": "green",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Мост",
+      "encounterDeck": "wasteland",
+      "questIconTag": "the_bridge"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_c_i_t_ruins",
+    "name": "Руины МИТ",
+    "tier": "red",
+    "terrain": "difficult",
+    "radiationAmount": 0,
+    "moveCost": 2,
+    "pointOfInterest": {
+      "type": "ruins",
+      "name": "Руины МИТ",
+      "encounterDeck": "wasteland",
+      "questIconTag": "c_i_t_ruins"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_crossroads_camp",
+    "name": "Лагерь на перекрёстке",
+    "tier": "crossroads",
+    "terrain": "difficult",
+    "radiationAmount": 0,
+    "moveCost": 2,
+    "pointOfInterest": {
+      "type": "crossroads",
+      "name": "Лагерь на перекрёстке",
+      "encounterDeck": "settlement",
+      "questIconTag": "crossroads_camp"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_diamond_city",
+    "name": "Даймонд-сити",
+    "tier": "red",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Даймонд-сити",
+      "encounterDeck": "settlement",
+      "questIconTag": "diamond_city"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_downtown_boston",
+    "name": "Центр Бостона",
+    "tier": "red",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Центр Бостона",
+      "encounterDeck": "settlement",
+      "questIconTag": "downtown_boston"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_ghoul_district",
+    "name": "Квартал гулей",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Квартал гулей",
+      "encounterDeck": "settlement",
+      "questIconTag": "ghoul_district"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_empty_wasteland",
+    "name": "Пустая пустошь",
+    "tier": "green",
+    "terrain": "difficult",
+    "radiationAmount": 0,
+    "moveCost": 2,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Пустая пустошь",
+      "encounterDeck": "wasteland",
+      "questIconTag": "empty_wasteland"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_far_harbor",
+    "name": "Фар-Харбор",
+    "tier": "green",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Фар-Харбор",
+      "encounterDeck": "settlement",
+      "questIconTag": "far_harbor"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_haven",
+    "name": "Убежище-Хейвен",
+    "tier": "red",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Убежище-Хейвен",
+      "encounterDeck": "settlement",
+      "questIconTag": "haven"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_highway_74",
+    "name": "Шоссе 74",
+    "tier": "green",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Шоссе 74",
+      "encounterDeck": "wasteland",
+      "questIconTag": "highway_74"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_hofmann_farm",
+    "name": "Ферма Хофмана",
+    "tier": "green",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Ферма Хофмана",
+      "encounterDeck": "settlement",
+      "questIconTag": "hofmann_farm"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_irradiated_wasteland",
+    "name": "Радиоактивная пустошь",
+    "tier": "green",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Радиоактивная пустошь",
+      "encounterDeck": "wasteland",
+      "questIconTag": "irradiated_wasteland"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_megaton",
+    "name": "Мегатонна",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Мегатонна",
+      "encounterDeck": "wasteland",
+      "questIconTag": "megaton"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_pendleton_estate",
+    "name": "Поместье Пендлтон",
+    "tier": "red",
+    "terrain": "difficult",
+    "radiationAmount": 0,
+    "moveCost": 2,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Поместье Пендлтон",
+      "encounterDeck": "settlement",
+      "questIconTag": "pendleton_estate"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_project_purity",
+    "name": "Проект «Чистота»",
+    "tier": "green",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Проект «Чистота»",
+      "encounterDeck": "wasteland",
+      "questIconTag": "project_purity"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_raider_camp",
+    "name": "Лагерь рейдеров",
+    "tier": "red",
+    "terrain": "difficult",
+    "radiationAmount": 0,
+    "moveCost": 2,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Лагерь рейдеров",
+      "encounterDeck": "wasteland",
+      "questIconTag": "raider_camp"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_red_rocket_station",
+    "name": "Заправка «Красная ракета»",
+    "tier": "green",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Заправка «Красная ракета»",
+      "encounterDeck": "wasteland",
+      "questIconTag": "red_rocket_station"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_robco_factory",
+    "name": "Завод «РобКо»",
+    "tier": "red",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Завод «РобКо»",
+      "encounterDeck": "settlement",
+      "questIconTag": "robco_factory"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_signal_interceptor",
+    "name": "Перехватчик сигналов",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Перехватчик сигналов",
+      "encounterDeck": "wasteland",
+      "questIconTag": "signal_interceptor"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_sepulcher",
+    "name": "Склеп",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Склеп",
+      "encounterDeck": "settlement",
+      "questIconTag": "sepulcher"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_super_duper_mart",
+    "name": "Супермаркет «Супер-Дупер»",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Супермаркет «Супер-Дупер»",
+      "encounterDeck": "wasteland",
+      "questIconTag": "super_duper_mart"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_super_mutant_camp",
+    "name": "Лагерь супермутантов",
+    "tier": "red",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Лагерь супермутантов",
+      "encounterDeck": "settlement",
+      "questIconTag": "super_mutant_camp"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_machine",
+    "name": "Машина",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Машина",
+      "encounterDeck": "wasteland",
+      "questIconTag": "the_machine"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_mall",
+    "name": "Молл",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Молл",
+      "encounterDeck": "wasteland",
+      "questIconTag": "the_mall"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_mill",
+    "name": "Литейная",
+    "tier": "red",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Литейная",
+      "encounterDeck": "wasteland",
+      "questIconTag": "the_mill"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_mothership",
+    "name": "Корабль пришельцев",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Корабль пришельцев",
+      "encounterDeck": "wasteland",
+      "questIconTag": "the_mothership"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_nucleus",
+    "name": "Ядро",
+    "tier": "green",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Ядро",
+      "encounterDeck": "settlement",
+      "questIconTag": "the_nucleus"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_railroad",
+    "name": "Штаб Подземки",
+    "tier": "red",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Штаб Подземки",
+      "encounterDeck": "settlement",
+      "questIconTag": "the_railroad"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_tower",
+    "name": "Башня",
+    "tier": "red",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Башня",
+      "encounterDeck": "settlement",
+      "questIconTag": "the_tower"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_wreck",
+    "name": "Обломки",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Обломки",
+      "encounterDeck": "settlement",
+      "questIconTag": "the_wreck"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_vault_84",
+    "name": "Убежище 84",
+    "tier": "vault",
+    "terrain": "difficult",
+    "radiationAmount": 0,
+    "moveCost": 2,
+    "pointOfInterest": {
+      "type": "vault",
+      "name": "Убежище 84",
+      "encounterDeck": "wasteland",
+      "questIconTag": "vault_84"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_vault_109",
+    "name": "Убежище 109",
+    "tier": "vault",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "vault",
+      "name": "Убежище 109",
+      "encounterDeck": "wasteland",
+      "questIconTag": "vault_109"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_vertibird",
+    "name": "Упавший винтокрыл",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Упавший винтокрыл",
+      "encounterDeck": "settlement",
+      "questIconTag": "vertibird"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_arroyo",
+    "name": "Арройо",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Арройо",
+      "encounterDeck": "settlement",
+      "questIconTag": "arroyo"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_boxcar",
+    "name": "Товарный вагон",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Товарный вагон",
+      "encounterDeck": "settlement",
+      "questIconTag": "boxcar"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_deadend_crossing",
+    "name": "Тупиковый перекрёсток",
+    "tier": "green",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Тупиковый перекрёсток",
+      "encounterDeck": "wasteland",
+      "questIconTag": "deadend_crossing"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_desert_wasteland",
+    "name": "Пустынная пустошь",
+    "tier": "green",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Пустынная пустошь",
+      "encounterDeck": "settlement",
+      "questIconTag": "desert_wasteland"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_empty_ruins",
+    "name": "Пустые руины",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "ruins",
+      "name": "Пустые руины",
+      "encounterDeck": "wasteland",
+      "questIconTag": "empty_ruins"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_endsmeet",
+    "name": "Край света",
+    "tier": "green",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Край света",
+      "encounterDeck": "settlement",
+      "questIconTag": "endsmeet"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_lost_hills_bunker",
+    "name": "Бункер Лост-Хиллс",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Бункер Лост-Хиллс",
+      "encounterDeck": "wasteland",
+      "questIconTag": "lost_hills_bunker"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_new_california_republic",
+    "name": "Новая Калифорнийская Республика",
+    "tier": "green",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Новая Калифорнийская Республика",
+      "encounterDeck": "settlement",
+      "questIconTag": "new_california_republic"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_poseidon_oil_rig",
+    "name": "Нефтяная вышка «Посейдон»",
+    "tier": "red",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Нефтяная вышка «Посейдон»",
+      "encounterDeck": "wasteland",
+      "questIconTag": "poseidon_oil_rig"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_cathedral",
+    "name": "Собор",
+    "tier": "red",
+    "terrain": "irradiated",
+    "radiationAmount": 1,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Собор",
+      "encounterDeck": "wasteland",
+      "questIconTag": "the_cathedral"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_hole",
+    "name": "Дыра",
+    "tier": "red",
+    "terrain": "difficult",
+    "radiationAmount": 0,
+    "moveCost": 2,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Дыра",
+      "encounterDeck": "wasteland",
+      "questIconTag": "the_hole"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_hub",
+    "name": "Хаб",
+    "tier": "red",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "settlement",
+      "name": "Хаб",
+      "encounterDeck": "settlement",
+      "questIconTag": "the_hub"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_the_palisades",
+    "name": "Палисады",
+    "tier": "red",
+    "terrain": "difficult",
+    "radiationAmount": 0,
+    "moveCost": 2,
+    "pointOfInterest": {
+      "type": "wasteland",
+      "name": "Палисады",
+      "encounterDeck": "wasteland",
+      "questIconTag": "the_palisades"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_vault_7",
+    "name": "Убежище 7",
+    "tier": "vault",
+    "terrain": "difficult",
+    "radiationAmount": 0,
+    "moveCost": 2,
+    "pointOfInterest": {
+      "type": "vault",
+      "name": "Убежище 7",
+      "encounterDeck": "wasteland",
+      "questIconTag": "vault_7"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "tile_vault_44",
+    "name": "Убежище 44",
+    "tier": "vault",
+    "terrain": "normal",
+    "radiationAmount": 0,
+    "moveCost": 1,
+    "pointOfInterest": {
+      "type": "vault",
+      "name": "Убежище 44",
+      "encounterDeck": "wasteland",
+      "questIconTag": "vault_44"
+    },
+    "connectedEdges": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+]

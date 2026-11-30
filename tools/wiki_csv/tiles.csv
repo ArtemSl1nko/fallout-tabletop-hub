@@ -1,0 +1,53 @@
+id,name,tier,terrain,radiationAmount,moveCost,poiType,poiName,encounterDeck
+tile_acadia,Acadia,red,difficult,0,2,settlement,Acadia,settlement
+tile_airship,Airship,green,normal,0,1,settlement,Airship,settlement
+tile_ashbury_road,Ashbury Road,green,normal,0,1,settlement,Ashbury Road,settlement
+tile_the_bomb,The bomb,green,normal,0,1,settlement,The bomb,settlement
+tile_the_bridge,The Bridge,green,irradiated,1,1,wasteland,The Bridge,wasteland
+tile_c_i_t_ruins,C.I.T. ruins,red,difficult,0,2,ruins,C.I.T. ruins,wasteland
+tile_crossroads_camp,Crossroads camp,crossroads,difficult,0,2,crossroads,Crossroads camp,settlement
+tile_diamond_city,Diamond City,red,normal,0,1,settlement,Diamond City,settlement
+tile_downtown_boston,Downtown Boston,red,normal,0,1,settlement,Downtown Boston,settlement
+tile_ghoul_district,Ghoul District,green,normal,0,1,settlement,Ghoul District,settlement
+tile_empty_wasteland,Empty wasteland,green,difficult,0,2,wasteland,Empty wasteland,wasteland
+tile_far_harbor,Far Harbor,green,irradiated,1,1,settlement,Far Harbor,settlement
+tile_haven,Haven,red,normal,0,1,settlement,Haven,settlement
+tile_highway_74,Highway 74,green,irradiated,1,1,wasteland,Highway 74,wasteland
+tile_hofmann_farm,Hofmann Farm,green,irradiated,1,1,settlement,Hofmann Farm,settlement
+tile_irradiated_wasteland,Irradiated wasteland,green,irradiated,1,1,wasteland,Irradiated wasteland,wasteland
+tile_megaton,Megaton,green,normal,0,1,wasteland,Megaton,wasteland
+tile_pendleton_estate,Pendleton Estate,red,difficult,0,2,settlement,Pendleton Estate,settlement
+tile_project_purity,Project Purity,green,irradiated,1,1,wasteland,Project Purity,wasteland
+tile_raider_camp,Raider camp,red,difficult,0,2,wasteland,Raider camp,wasteland
+tile_red_rocket_station,Red Rocket Station,green,irradiated,1,1,wasteland,Red Rocket Station,wasteland
+tile_robco_factory,RobCo factory,red,irradiated,1,1,settlement,RobCo factory,settlement
+tile_signal_interceptor,Signal interceptor,green,normal,0,1,wasteland,Signal interceptor,wasteland
+tile_sepulcher,Sepulcher,green,normal,0,1,settlement,Sepulcher,settlement
+tile_super_duper_mart,Super Duper Mart,green,normal,0,1,wasteland,Super Duper Mart,wasteland
+tile_super_mutant_camp,Super mutant camp,red,irradiated,1,1,settlement,Super mutant camp,settlement
+tile_the_machine,The Machine,green,normal,0,1,wasteland,The Machine,wasteland
+tile_the_mall,The Mall,green,normal,0,1,wasteland,The Mall,wasteland
+tile_the_mill,The Mill,red,irradiated,1,1,wasteland,The Mill,wasteland
+tile_the_mothership,The Mothership,green,normal,0,1,wasteland,The Mothership,wasteland
+tile_the_nucleus,The Nucleus,green,irradiated,1,1,settlement,The Nucleus,settlement
+tile_the_railroad,The Railroad,red,normal,0,1,settlement,The Railroad,settlement
+tile_the_tower,The Tower,red,normal,0,1,settlement,The Tower,settlement
+tile_the_wreck,The Wreck,green,normal,0,1,settlement,The Wreck,settlement
+tile_vault_84,Vault 84,vault,difficult,0,2,vault,Vault 84,wasteland
+tile_vault_109,Vault 109,vault,irradiated,1,1,vault,Vault 109,wasteland
+tile_vertibird,Vertibird,green,normal,0,1,settlement,Vertibird,settlement
+tile_arroyo,Arroyo,green,normal,0,1,settlement,Arroyo,settlement
+tile_boxcar,Boxcar,green,normal,0,1,settlement,Boxcar,settlement
+tile_deadend_crossing,Deadend Crossing,green,irradiated,1,1,wasteland,Deadend Crossing,wasteland
+tile_desert_wasteland,Desert wasteland,green,irradiated,1,1,settlement,Desert wasteland,settlement
+tile_empty_ruins,Empty ruins,green,normal,0,1,ruins,Empty ruins,wasteland
+tile_endsmeet,Endsmeet,green,irradiated,1,1,settlement,Endsmeet,settlement
+tile_lost_hills_bunker,Lost Hills bunker,green,normal,0,1,wasteland,Lost Hills bunker,wasteland
+tile_new_california_republic,New California Republic,green,normal,0,1,settlement,New California Republic,settlement
+tile_poseidon_oil_rig,Poseidon Oil Rig,red,irradiated,1,1,wasteland,Poseidon Oil Rig,wasteland
+tile_the_cathedral,The Cathedral,red,irradiated,1,1,wasteland,The Cathedral,wasteland
+tile_the_hole,The Hole,red,difficult,0,2,wasteland,The Hole,wasteland
+tile_the_hub,The Hub,red,normal,0,1,settlement,The Hub,settlement
+tile_the_palisades,The Palisades,red,difficult,0,2,wasteland,The Palisades,wasteland
+tile_vault_7,Vault 7,vault,difficult,0,2,vault,Vault 7,wasteland
+tile_vault_44,Vault 44,vault,normal,0,1,vault,Vault 44,wasteland

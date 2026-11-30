@@ -1,0 +1,208 @@
+[
+  {
+    "id": "char_brotherhood_outcast",
+    "name": "Изгой Братства Стали",
+    "origin": "Базовая игра",
+    "startingSpecial": [
+      "I"
+    ],
+    "startingLootIds": [
+      "loot_t_45_power_armor"
+    ],
+    "startingCaps": 3,
+    "startingHp": 16,
+    "startingRadiation": 0,
+    "carryLimit": 4,
+    "trait": {
+      "name": "Ветеран Братства",
+      "description": "Начинает партию в силовой броне T-45.",
+      "effectCode": "bos_armor_bonus"
+    },
+    "avatarIcon": "bos_outcast"
+  },
+  {
+    "id": "char_ghoul",
+    "name": "Гуль",
+    "origin": "Базовая игра",
+    "startingSpecial": [
+      "P"
+    ],
+    "startingLootIds": [],
+    "startingCaps": 3,
+    "startingHp": 12,
+    "startingRadiation": 0,
+    "carryLimit": 4,
+    "trait": {
+      "name": "Мутация гуля",
+      "description": "Максимум HP равен 12 вместо 16; радиация лечит вместо урона; начинает с чертой Изгой.",
+      "effectCode": "ghoul_rad_immune"
+    },
+    "avatarIcon": "ghoul"
+  },
+  {
+    "id": "char_super_mutant",
+    "name": "Супермутант",
+    "origin": "Базовая игра",
+    "startingSpecial": [
+      "S"
+    ],
+    "startingLootIds": [],
+    "startingCaps": 3,
+    "startingHp": 16,
+    "startingRadiation": 0,
+    "carryLimit": 4,
+    "trait": {
+      "name": "Дитя ВРЭ",
+      "description": "Получает опыт (XP) каждый раз при получении радиации; начинает с чертой Супермутант.",
+      "effectCode": "super_mutant_melee_bonus"
+    },
+    "avatarIcon": "super_mutant"
+  },
+  {
+    "id": "char_vault_dweller",
+    "name": "Выходец из Убежища",
+    "origin": "Базовая игра",
+    "startingSpecial": [
+      "L"
+    ],
+    "startingLootIds": [
+      "loot_vault_suit"
+    ],
+    "startingCaps": 3,
+    "startingHp": 16,
+    "startingRadiation": 0,
+    "carryLimit": 4,
+    "trait": {
+      "name": "Наследие Убежища",
+      "description": "Начинает в комбинезоне Убежища (броня 1, можно носить под другой одеждой).",
+      "effectCode": "vault_dweller_rad_resist"
+    },
+    "avatarIcon": "vault_boy_suit"
+  },
+  {
+    "id": "char_wastelander",
+    "name": "Житель Пустоши",
+    "origin": "Базовая игра",
+    "startingSpecial": [
+      "A"
+    ],
+    "startingLootIds": [
+      "loot_tire_iron"
+    ],
+    "startingCaps": 3,
+    "startingHp": 16,
+    "startingRadiation": 0,
+    "carryLimit": 4,
+    "trait": {
+      "name": "Закалка скитальца",
+      "description": "Начинает с надёжной монтировкой для ближнего боя.",
+      "effectCode": "wastelander_extra_move"
+    },
+    "avatarIcon": "wasteland_ranger"
+  },
+  {
+    "id": "char_mister_handy",
+    "name": "Мистер Помощник",
+    "origin": "Новая Калифорния",
+    "startingSpecial": [
+      "E"
+    ],
+    "startingLootIds": [
+      "loot_modular_exoplating"
+    ],
+    "startingCaps": 3,
+    "startingHp": 16,
+    "startingRadiation": 0,
+    "carryLimit": 5,
+    "trait": {
+      "name": "Модульное шасси",
+      "description": "Не использует химикаты; может сбрасывать Хлам для восстановления 5 HP; лимит веса увеличен.",
+      "effectCode": "bos_armor_bonus"
+    },
+    "avatarIcon": "mr_handy"
+  },
+  {
+    "id": "char_caravan_merchant",
+    "name": "Торговец каравана",
+    "origin": "Новая Калифорния",
+    "startingSpecial": [
+      "C"
+    ],
+    "startingLootIds": [
+      "loot_lady_butterheart"
+    ],
+    "startingCaps": 3,
+    "startingHp": 16,
+    "startingRadiation": 0,
+    "carryLimit": 4,
+    "trait": {
+      "name": "Караванный брамин",
+      "description": "Начинает со спутницей Леди Баттерхарт, позволяющей торговать в пути.",
+      "effectCode": "wastelander_extra_move"
+    },
+    "avatarIcon": "caravan_merchant"
+  },
+  {
+    "id": "char_enclave_deserter",
+    "name": "Дезертир Анклава",
+    "origin": "Новая Калифорния",
+    "startingSpecial": [
+      "S"
+    ],
+    "startingLootIds": [
+      "loot_advanced_power_armor"
+    ],
+    "startingCaps": 3,
+    "startingHp": 16,
+    "startingRadiation": 0,
+    "carryLimit": 4,
+    "trait": {
+      "name": "Улучшенная броня",
+      "description": "Начинает в улучшенной силовой броне Анклава.",
+      "effectCode": "bos_armor_bonus"
+    },
+    "avatarIcon": "enclave_deserter"
+  },
+  {
+    "id": "char_lone_gunslinger",
+    "name": "Одинокий стрелок",
+    "origin": "Новая Калифорния",
+    "startingSpecial": [
+      "L"
+    ],
+    "startingLootIds": [
+      "loot_trusty_sidearm"
+    ],
+    "startingCaps": 3,
+    "startingHp": 16,
+    "startingRadiation": 0,
+    "carryLimit": 4,
+    "trait": {
+      "name": "Верный револьвер",
+      "description": "Начинает с Верным пистолетом (+переброс Удачи для дальнобойного оружия); не берёт спутников.",
+      "effectCode": "wastelander_extra_move"
+    },
+    "avatarIcon": "lone_gunslinger"
+  },
+  {
+    "id": "char_ncr_ranger",
+    "name": "Рейнджер НКР",
+    "origin": "Новая Калифорния",
+    "startingSpecial": [
+      "P"
+    ],
+    "startingLootIds": [
+      "loot_wasteland_map"
+    ],
+    "startingCaps": 3,
+    "startingHp": 16,
+    "startingRadiation": 0,
+    "carryLimit": 4,
+    "trait": {
+      "name": "Разведчик Пустоши",
+      "description": "Начинает с Картой Пустоши и может выбирать стартовый тайл.",
+      "effectCode": "wastelander_extra_move"
+    },
+    "avatarIcon": "ncr_ranger"
+  }
+]

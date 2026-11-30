@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "loot_vault_suit",
+    "name": "Комбинезон Убежища",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [
+      "E"
+    ],
+    "armorValue": 1,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Броня 1. Даёт переброс при наличии Выносливости (E). Позволяет надеть второй элемент одежды."
+  },
+  {
+    "id": "loot_lady_butterheart",
+    "name": "Леди Баттерхарт",
+    "category": "companion",
+    "slot": "companion",
+    "weight": 0,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "companionEffect": {
+      "passiveSummary": "Спутник-брамин: даёт +4 крышки на старте и позволяет открывать торговлю.",
+      "absorbDamage": 0,
+      "extraCarryWeight": 0
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Спутник-брамин: даёт +4 крышки на старте и позволяет открывать торговлю."
+  },
+  {
+    "id": "loot_missile_launcher",
+    "name": "Ракетомёт",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 10,
+    "rerollStats": [
+      "E",
+      "L"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Тяжёлое дальнобойное оружие. При истощении требует отдыха на привале."
+  },
+  {
+    "id": "loot_brahmin_steak",
+    "name": "Стейк из брамина",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Сытная пища Пустоши. Восстанавливает здоровье при использовании.",
+    "chemEffect": {
+      "healHp": 8,
+      "healRad": 1
+    }
+  },
+  {
+    "id": "loot_g_e_c_k",
+    "name": "Г.Э.К.К.",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 12,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Генератор Эдемских Кущ Компактный — легендарное довоенное устройство восстановления."
+  },
+  {
+    "id": "loot_junk",
+    "name": "Хлам",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 2,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Полезные запчасти. Можно продать за крышки или использовать для ремонта/лечения Мистера Помощника."
+  },
+  {
+    "id": "loot_med_x",
+    "name": "Мед-X",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Мощное обезболивающее. Снижает получаемый урон в бою."
+  },
+  {
+    "id": "loot_nuka_cola",
+    "name": "Ядер-Кола",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 2,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Освежающий напиток. Восстанавливает силы и даёт 1 крышку.",
+    "chemEffect": {
+      "bonusAp": 1
+    }
+  },
+  {
+    "id": "loot_nuka_cola_quantum",
+    "name": "Квантовая Ядер-Кола",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Редкий напиток: даёт дополнительные очки действий или исцеление."
+  },
+  {
+    "id": "loot_purified_water",
+    "name": "Очищенная вода",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Чистая вода: восстанавливает здоровье и выводит радиацию.",
+    "chemEffect": {
+      "healHp": 5
+    }
+  },
+  {
+    "id": "loot_rad_x",
+    "name": "Рад-X",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Профилактический препарат от облучения: защищает от радиации."
+  },
+  {
+    "id": "loot_stimpak",
+    "name": "Стимулятор",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 5,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Сбросьте карту в свой ход, чтобы полностью восстановить HP.",
+    "chemEffect": {
+      "healHp": 16
+    }
+  },
+  {
+    "id": "loot_wasteland_survival_guide",
+    "name": "Руководство по выживанию",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 2,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Ценная книга: приносит опыт и бонусы к проверкам выживания."
+  },
+  {
+    "id": "loot_water",
+    "name": "Вода",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Восстанавливает немного здоровья в пути.",
+    "chemEffect": {
+      "healHp": 5,
+      "healRad": 1
+    }
+  },
+  {
+    "id": "loot_advanced_power_armor",
+    "name": "Улучшенная силовая броня",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 0,
+    "capValue": 6,
+    "rerollStats": [],
+    "armorValue": 1,
+    "isOneTimeUse": false,
+    "isPowerArmor": true,
+    "description": "Тяжёлая броня Анклава. Высокая защита и дополнительный опыт за победы."
+  },
+  {
+    "id": "loot_combat_armor",
+    "name": "Боевая броня",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 1,
+    "capValue": 10,
+    "rerollStats": [],
+    "armorValue": 2,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Броня 2. Позволяет пожертвовать бодростью ради +1 прямого попадания в бою."
+  },
+  {
+    "id": "loot_detective_s_coat",
+    "name": "Плащ детектива",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 1,
+    "capValue": 6,
+    "rerollStats": [
+      "P"
+    ],
+    "armorValue": 1,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Одежда с бонусами к Восприятию и проверкам расследования."
+  },
+  {
+    "id": "loot_flight_helmet",
+    "name": "Шлем пилота",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [],
+    "armorValue": 1,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Защитный шлем с перебросами в бою."
+  },
+  {
+    "id": "loot_formalwear",
+    "name": "Деловой костюм",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 1,
+    "capValue": 7,
+    "rerollStats": [
+      "C"
+    ],
+    "armorValue": 1,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Броня 1. Даёт +1 успех на проверках Харизмы (C) и снимает требования спутников."
+  },
+  {
+    "id": "loot_hazmat_suit",
+    "name": "Защитный костюм",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 1,
+    "capValue": 6,
+    "rerollStats": [
+      "E"
+    ],
+    "armorValue": 1,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Костюм химзащиты: полностью защищает от радиационного фона местности."
+  },
+  {
+    "id": "loot_lab_coat",
+    "name": "Лабораторный халат",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 1,
+    "capValue": 6,
+    "rerollStats": [
+      "I"
+    ],
+    "armorValue": 1,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Учёная одежда: усиливает проверки Интеллекта (I)."
+  },
+  {
+    "id": "loot_metal_armor",
+    "name": "Металлическая броня",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [
+      "C",
+      "A"
+    ],
+    "armorValue": 1,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Надёжная самодельная броня с высокой защитой от пуль."
+  },
+  {
+    "id": "loot_modular_exoplating",
+    "name": "Модульная обшивка",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 1,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Специальная броня Мистера Помощника: заменяет лечение препаратами на ремонт хламом."
+  },
+  {
+    "id": "loot_raider_armor",
+    "name": "Броня рейдеров",
+    "category": "apparel",
+    "slot": "apparel",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Шипованная броня из автопокрышек и металла."
+  },
+  {
+    "id": "loot_singed_duster",
+    "name": "Опалённый пыльник",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 1,
+    "capValue": 6,
+    "rerollStats": [
+      "A",
+      "L"
+    ],
+    "armorValue": 1,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Изношенный плащ странника с защитой от опасностей Пустоши."
+  },
+  {
+    "id": "loot_t_45_power_armor",
+    "name": "Силовая броня T-45",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 0,
+    "capValue": 6,
+    "rerollStats": [],
+    "armorValue": 2,
+    "isOneTimeUse": false,
+    "isPowerArmor": true,
+    "description": "Мощная довоенная силовая броня Братства Стали."
+  },
+  {
+    "id": "loot_t_60_power_armor",
+    "name": "Силовая броня T-60",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 0,
+    "capValue": 11,
+    "rerollStats": [
+      "E"
+    ],
+    "armorValue": 3,
+    "isOneTimeUse": false,
+    "isPowerArmor": true,
+    "description": "Усовершенствованная силовая броня с повышенной прочностью."
+  },
+  {
+    "id": "loot_t_60e_power_armor",
+    "name": "Силовая броня T-60e",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 0,
+    "capValue": 11,
+    "rerollStats": [
+      "S"
+    ],
+    "armorValue": 3,
+    "isOneTimeUse": false,
+    "isPowerArmor": true,
+    "description": "Офицерская силовая броня Братства Стали с максимальной защитой."
+  },
+  {
+    "id": "loot_tesla_armor",
+    "name": "Броня «Тесла»",
+    "category": "armor",
+    "slot": "armor",
+    "weight": 1,
+    "capValue": 12,
+    "rerollStats": [],
+    "armorValue": 2,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Энергетическая броня, усиливающая энергетическое оружие и защиту."
+  },
+  {
+    "id": "loot_vault_security_armor",
+    "name": "Броня охраны Убежища",
+    "category": "apparel",
+    "slot": "apparel",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Лёгкая броня службы безопасности «Волт-Тек»."
+  },
+  {
+    "id": "loot_berry_mentats",
+    "name": "Ягодные ментаты",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [
+      "I"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Усилитель восприятия и интеллекта для сложных проверок."
+  },
+  {
+    "id": "loot_buffout",
+    "name": "Баффаут",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [
+      "S",
+      "E"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Стероидный препарат: временно повышает Силу (S) и Выносливость (E)."
+  },
+  {
+    "id": "loot_calmex",
+    "name": "Калмекс",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [
+      "P",
+      "E",
+      "A"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Успокоительный препарат: помогает в скрытности и точной стрельбе."
+  },
+  {
+    "id": "loot_day_tripper",
+    "name": "Дневной триппер",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [
+      "E",
+      "C",
+      "L"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Препарат для проверок Харизмы (C) и Удачи (L)."
+  },
+  {
+    "id": "loot_grape_mentats",
+    "name": "Виноградные ментаты",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [
+      "C"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Помогают в торговле и убеждении (Харизма)."
+  },
+  {
+    "id": "loot_jet",
+    "name": "Винт",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [
+      "E"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Боевой ингалятор: даёт дополнительное очко действий (+1 ОД) на ход."
+  },
+  {
+    "id": "loot_mentats",
+    "name": "Ментаты",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [
+      "P",
+      "E",
+      "I"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Ноотропный препарат: усиливает Восприятие (P) и Интеллект (I)."
+  },
+  {
+    "id": "loot_orange_mentats",
+    "name": "Апельсиновые ментаты",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [
+      "P"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Повышают точность прицеливания в V.A.T.S."
+  },
+  {
+    "id": "loot_psycho",
+    "name": "Психо",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [
+      "E"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Боевой стимулятор: даёт бонусные попадания в бою V.A.T.S."
+  },
+  {
+    "id": "loot_radaway",
+    "name": "Антирадин",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Сбросьте карту в свой ход, чтобы снять до 4 единиц радиации.",
+    "chemEffect": {
+      "healRad": 4
+    }
+  },
+  {
+    "id": "loot_ultra_jet",
+    "name": "Ультра-винт",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 7,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Сверхмощный допинг, дающий дополнительные действия в ход."
+  },
+  {
+    "id": "loot_cryo_grenade",
+    "name": "Криограната",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Одноразовая граната: замораживает врага и наносит урон."
+  },
+  {
+    "id": "loot_fragmentation_grenade",
+    "name": "Осколочная граната",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Одноразовая граната: наносит гарантированные попадания в бою."
+  },
+  {
+    "id": "loot_astoundingly_awesome_tales",
+    "name": "Потрясающе крутые истории",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 2,
+    "rerollStats": [
+      "L"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Довоенный журнал: при прочтении даёт опыт (XP)."
+  },
+  {
+    "id": "loot_covert_ops_training",
+    "name": "Курс тайных операций",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 2,
+    "rerollStats": [
+      "P"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Учебное пособие: усиливает скрытность и бои."
+  },
+  {
+    "id": "loot_grognak_the_barbarian",
+    "name": "Грогнак-варвар",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 2,
+    "rerollStats": [
+      "S"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Комикс: даёт бонус в ближнем бою и опыт."
+  },
+  {
+    "id": "loot_guns_bullets",
+    "name": "Оружие и пули",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 2,
+    "rerollStats": [
+      "A"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Журнал: усиливает стрелковое оружие и даёт опыт."
+  },
+  {
+    "id": "loot_live_love",
+    "name": "Живи и люби",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 2,
+    "rerollStats": [
+      "C"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Журнал о спутниках и взаимопомощи."
+  },
+  {
+    "id": "loot_tesla_science",
+    "name": "Наука «Тесла»",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 2,
+    "rerollStats": [
+      "I"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Научный журнал: даёт бонус к энергетическому оружию."
+  },
+  {
+    "id": "loot_unstoppables",
+    "name": "Неудержимые",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 2,
+    "rerollStats": [
+      "E"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Комикс о супергероях: повышает живучесть и удачу."
+  },
+  {
+    "id": "loot_bobby_pin",
+    "name": "Заколка",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 2,
+    "rerollStats": [
+      "P"
+    ],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Отмычка: помогает открывать запертые двери и тайники без проверки."
+  },
+  {
+    "id": "loot_pip_boy",
+    "name": "Пип-Бой",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 5,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Наручный компьютер «Волт-Тек»: помогает в навигации и проверках."
+  },
+  {
+    "id": "loot_stealth_boy",
+    "name": "Стелс-бой",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 6,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Генератор невидимости: позволяет проскальзывать мимо врагов."
+  },
+  {
+    "id": "loot_wasteland_map",
+    "name": "Карта Пустоши",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Позволяет подсматривать закрытые тайлы и выбирать стартовую локацию."
+  },
+  {
+    "id": "loot_you_re_special",
+    "name": "Книга «Ты — S.P.E.C.I.A.L.»",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Даёт дополнительный жетон характеристики S.P.E.C.I.A.L."
+  },
+  {
+    "id": "loot_bear_trap",
+    "name": "Капкан",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Ловушка на гексе: задерживает и ранит преследующих врагов."
+  },
+  {
+    "id": "loot_bottlecap_mine",
+    "name": "Крышко-мина",
+    "category": "chem",
+    "slot": "consumable",
+    "weight": 1,
+    "capValue": 2,
+    "rerollStats": [],
+    "armorValue": 0,
+    "isOneTimeUse": true,
+    "isPowerArmor": false,
+    "description": "Взрывная ловушка: наносит урон врагам при активации."
+  },
+  {
+    "id": "loot_44_pistol",
+    "name": "Револьвер .44",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 9,
+    "rerollStats": [
+      "A"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 0,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Мощный крупнокалиберный револьвер с привязкой к Ловкости/Удаче."
+  },
+  {
+    "id": "loot_10mm_pistol",
+    "name": "10-мм пистолет",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [
+      "A"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Надёжное табельное оружие для ближней и средней дистанции."
+  },
+  {
+    "id": "loot_alien_blaster",
+    "name": "Бластер чужих",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 8,
+    "rerollStats": [
+      "I"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Инопланетное энергетическое оружие с огромной пробивной мощью."
+  },
+  {
+    "id": "loot_big_frigger",
+    "name": "Большой Фриггер",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 0,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Тяжёлое уникальное оружие Пустоши."
+  },
+  {
+    "id": "loot_combat_knife",
+    "name": "Боевой нож",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [
+      "A"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 0,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Лёгкое клинковое оружие ближнего боя."
+  },
+  {
+    "id": "loot_cryolator",
+    "name": "Криолятор",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 0,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Экспериментальный излучатель холода из Убежища 111."
+  },
+  {
+    "id": "loot_fat_man",
+    "name": "Толстяк",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 11,
+    "rerollStats": [
+      "E",
+      "I",
+      "A",
+      "L"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Портативный ядерный гранатомёт разрушительной силы."
+  },
+  {
+    "id": "loot_flamer",
+    "name": "Огнемёт",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 11,
+    "rerollStats": [
+      "P"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Сжигает цели в ближнем и среднем радиусе."
+  },
+  {
+    "id": "loot_gamma_gun",
+    "name": "Гамма-пушка",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 0,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Излучатель жёсткой радиации, эффективный против людей."
+  },
+  {
+    "id": "loot_harpoon_gun",
+    "name": "Гарпуномёт",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 6,
+    "rerollStats": [
+      "P"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Мощное морское оружие Фар-Харбора."
+  },
+  {
+    "id": "loot_hunting_rifle",
+    "name": "Охотничья винтовка",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 6,
+    "rerollStats": [
+      "P",
+      "A"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Дальнобойная винтовка со скользящим затвором."
+  },
+  {
+    "id": "loot_laser_rifle",
+    "name": "Лазерная винтовка",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [
+      "I",
+      "A"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Дальнобойное энергетическое оружие. Даёт перебросы за Интеллект (I) и Ловкость (A)."
+  },
+  {
+    "id": "loot_minigun",
+    "name": "Миниган",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 11,
+    "rerollStats": [
+      "S",
+      "E",
+      "A"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Скорострельный шестиствольный пулемёт."
+  },
+  {
+    "id": "loot_pipe_rifle",
+    "name": "Гладкоствольный карабин",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 4,
+    "rerollStats": [
+      "P",
+      "A"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Простое самодельное огнестрельное оружие."
+  },
+  {
+    "id": "loot_pipe_wrench",
+    "name": "Газовый ключ",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [
+      "S"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 0,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Тяжёлый инструмент для ближнего боя."
+  },
+  {
+    "id": "loot_plasma_gun",
+    "name": "Плазменная винтовка",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 8,
+    "rerollStats": [
+      "I",
+      "A",
+      "L"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Передовое оружие, выпускающее сгустки раскалённой плазмы."
+  },
+  {
+    "id": "loot_ripper",
+    "name": "Потрошитель",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 6,
+    "rerollStats": [
+      "S",
+      "A"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 0,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Вибронож с цепным лезвием для ближнего боя."
+  },
+  {
+    "id": "loot_rockville_slugger",
+    "name": "Роквиллский отбойник",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 6,
+    "rerollStats": [
+      "S"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 0,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Мощная модифицированная бейсбольная бита."
+  },
+  {
+    "id": "loot_shishkebab",
+    "name": "Шиш-кебаб",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 8,
+    "rerollStats": [
+      "S",
+      "A"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 0,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Огненный клинок с газовым баллоном."
+  },
+  {
+    "id": "loot_sniper_rifle",
+    "name": "Снайперская винтовка",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 10,
+    "rerollStats": [
+      "P",
+      "A"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Высокоточная дальнобойная винтовка."
+  },
+  {
+    "id": "loot_super_sledge",
+    "name": "Супермолот",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 11,
+    "rerollStats": [
+      "S",
+      "L"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 0,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Кинетический двуручный молот, сокрушающий броню."
+  },
+  {
+    "id": "loot_tesla_rifle",
+    "name": "Тесла-карабин",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 0,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Дуговое энергетическое оружие, бьющее молнией."
+  },
+  {
+    "id": "loot_tire_iron",
+    "name": "Монтировка",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 5,
+    "rerollStats": [
+      "S"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 0,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Крепкая стальная монтировка. Стартовое оружие Жителя Пустоши."
+  },
+  {
+    "id": "loot_trusty_sidearm",
+    "name": "Верный пистолет",
+    "category": "weapon",
+    "slot": "weapon",
+    "weight": 1,
+    "capValue": 5,
+    "rerollStats": [
+      "L"
+    ],
+    "armorValue": 0,
+    "weaponStats": {
+      "minRange": 0,
+      "maxRange": 1,
+      "bonusHits": 0,
+      "ignoreArmor": false
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Уникальный пистолет Одинокого стрелка: даёт переброс за Удачу (L)."
+  },
+  {
+    "id": "loot_goris",
+    "name": "Горис",
+    "category": "companion",
+    "slot": "companion",
+    "weight": 0,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "companionEffect": {
+      "passiveSummary": "Умный говорящий Коготь смерти — верный спутник.",
+      "absorbDamage": 0,
+      "extraCarryWeight": 0
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Умный говорящий Коготь смерти — верный спутник."
+  },
+  {
+    "id": "loot_harold",
+    "name": "Гарольд",
+    "category": "companion",
+    "slot": "companion",
+    "weight": 0,
+    "capValue": 3,
+    "rerollStats": [
+      "I"
+    ],
+    "armorValue": 0,
+    "companionEffect": {
+      "passiveSummary": "Мутант-долгожитель с ростком на голове, хранитель мудрости Пустоши.",
+      "absorbDamage": 1,
+      "extraCarryWeight": 0
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Мутант-долгожитель с ростком на голове, хранитель мудрости Пустоши."
+  },
+  {
+    "id": "loot_ian",
+    "name": "Ян",
+    "category": "companion",
+    "slot": "companion",
+    "weight": 0,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "companionEffect": {
+      "passiveSummary": "Опытный телохранитель из Шэйди-Сэндс.",
+      "absorbDamage": 0,
+      "extraCarryWeight": 0
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Опытный телохранитель из Шэйди-Сэндс."
+  },
+  {
+    "id": "loot_john_cassidy",
+    "name": "Джон Кэссиди",
+    "category": "companion",
+    "slot": "companion",
+    "weight": 0,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "companionEffect": {
+      "passiveSummary": "Меткий стрелок и опытный караванщик.",
+      "absorbDamage": 0,
+      "extraCarryWeight": 0
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Меткий стрелок и опытный караванщик."
+  },
+  {
+    "id": "loot_marcus",
+    "name": "Маркус",
+    "category": "companion",
+    "slot": "companion",
+    "weight": 0,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "companionEffect": {
+      "passiveSummary": "Разумный супермутант, бывший шериф Брокен-Хиллс.",
+      "absorbDamage": 0,
+      "extraCarryWeight": 0
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Разумный супермутант, бывший шериф Брокен-Хиллс."
+  },
+  {
+    "id": "loot_tycho",
+    "name": "Тихо",
+    "category": "companion",
+    "slot": "companion",
+    "weight": 0,
+    "capValue": 3,
+    "rerollStats": [],
+    "armorValue": 0,
+    "companionEffect": {
+      "passiveSummary": "Бывший Рейнджер Пустыни и мастер выживания.",
+      "absorbDamage": 0,
+      "extraCarryWeight": 0
+    },
+    "isOneTimeUse": false,
+    "isPowerArmor": false,
+    "description": "Бывший Рейнджер Пустыни и мастер выживания."
+  }
+]

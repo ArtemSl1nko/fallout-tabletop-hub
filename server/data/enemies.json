@@ -1,0 +1,660 @@
+[
+  {
+    "id": "enemy_brotherhood_paladin_the_capital_wasteland",
+    "name": "Паладин Братства Стали",
+    "level": 1,
+    "category": "human",
+    "vulnerableZones": [
+      "torso",
+      "legs"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "ranged"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 1,
+    "spriteKey": "enemy_brotherhood_paladin_the_capital_wasteland"
+  },
+  {
+    "id": "enemy_brotherhood_paladin_rise_of_the_master",
+    "name": "Паладин Братства (Лост-Хиллс)",
+    "level": 2,
+    "category": "human",
+    "vulnerableZones": [
+      "head",
+      "legs"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "armored",
+      "ranged"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_brotherhood_paladin_rise_of_the_master"
+  },
+  {
+    "id": "enemy_railroad_member_the_commonwealth",
+    "name": "Агент Подземки",
+    "level": 1,
+    "category": "human",
+    "vulnerableZones": [
+      "head",
+      "legs"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "aggressive"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_railroad_member_the_commonwealth"
+  },
+  {
+    "id": "enemy_rebel_slave_the_pitt",
+    "name": "Восставший раб Питта",
+    "level": 1,
+    "category": "human",
+    "vulnerableZones": [
+      "torso"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "aggressive"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_rebel_slave_the_pitt"
+  },
+  {
+    "id": "enemy_enclave_soldier_the_capital_wasteland",
+    "name": "Солдат Анклава",
+    "level": 1,
+    "category": "human",
+    "vulnerableZones": [
+      "head",
+      "torso"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "aggressive",
+      "ranged"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_enclave_soldier_the_capital_wasteland"
+  },
+  {
+    "id": "enemy_enclave_soldier_new_california",
+    "name": "Штурмовик Анклава",
+    "level": 2,
+    "category": "human",
+    "vulnerableZones": [
+      "torso"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "aggressive",
+      "armored"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_enclave_soldier_new_california"
+  },
+  {
+    "id": "enemy_slaver_the_pitt",
+    "name": "Работорговец Питта",
+    "level": 1,
+    "category": "human",
+    "vulnerableZones": [
+      "head",
+      "torso"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "ranged"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 1,
+    "spriteKey": "enemy_slaver_the_pitt"
+  },
+  {
+    "id": "enemy_synth_the_commonwealth",
+    "name": "Синт Института",
+    "level": 2,
+    "category": "synth",
+    "vulnerableZones": [
+      "torso"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "armored",
+      "ranged"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 1,
+    "spriteKey": "enemy_synth_the_commonwealth"
+  },
+  {
+    "id": "enemy_unity_acolyte_rise_of_the_master",
+    "name": "Послушник Единства",
+    "level": 1,
+    "category": "human",
+    "vulnerableZones": [
+      "head",
+      "torso"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "aggressive",
+      "irradiated"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_unity_acolyte_rise_of_the_master"
+  },
+  {
+    "id": "enemy_bloatfly",
+    "name": "Гнус",
+    "level": 1,
+    "category": "creature",
+    "vulnerableZones": [
+      "head",
+      "torso"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "ranged"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_bloatfly"
+  },
+  {
+    "id": "enemy_bloodbug",
+    "name": "Кровожук",
+    "level": 1,
+    "category": "creature",
+    "vulnerableZones": [
+      "torso",
+      "legs"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "irradiated"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_bloodbug"
+  },
+  {
+    "id": "enemy_feral_ghoul",
+    "name": "Дикий гуль",
+    "level": 2,
+    "category": "ghoul",
+    "vulnerableZones": [
+      "head",
+      "torso",
+      "legs"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "aggressive"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_feral_ghoul"
+  },
+  {
+    "id": "enemy_fire_ant",
+    "name": "Огненный муравей",
+    "level": 2,
+    "category": "creature",
+    "vulnerableZones": [
+      "head",
+      "torso"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "ranged"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_fire_ant"
+  },
+  {
+    "id": "enemy_mole_rat",
+    "name": "Кротокрыс",
+    "level": 1,
+    "category": "creature",
+    "vulnerableZones": [
+      "torso"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "retreat"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_mole_rat"
+  },
+  {
+    "id": "enemy_radroach",
+    "name": "Радтаракан",
+    "level": 1,
+    "category": "creature",
+    "vulnerableZones": [
+      "torso",
+      "legs"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "irradiated"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_radroach"
+  },
+  {
+    "id": "enemy_radscorpion",
+    "name": "Радскорпион",
+    "level": 1,
+    "category": "creature",
+    "vulnerableZones": [
+      "torso",
+      "legs"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "aggressive",
+      "retreat"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_radscorpion"
+  },
+  {
+    "id": "enemy_stingwing",
+    "name": "Жалокрыл",
+    "level": 2,
+    "category": "creature",
+    "vulnerableZones": [
+      "head",
+      "torso"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_stingwing"
+  },
+  {
+    "id": "enemy_acolyte",
+    "name": "Культист",
+    "level": 2,
+    "category": "human",
+    "vulnerableZones": [
+      "head",
+      "torso"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "retreat"
+    ],
+    "xpReward": 2,
+    "capsReward": 2,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_acolyte"
+  },
+  {
+    "id": "enemy_bounty_hunter",
+    "name": "Охотник за головами",
+    "level": 2,
+    "category": "human",
+    "vulnerableZones": [
+      "torso",
+      "legs"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "ranged"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 1,
+    "spriteKey": "enemy_bounty_hunter"
+  },
+  {
+    "id": "enemy_looter",
+    "name": "Мародёр",
+    "level": 1,
+    "category": "human",
+    "vulnerableZones": [
+      "legs"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "retreat"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 1,
+    "spriteKey": "enemy_looter"
+  },
+  {
+    "id": "enemy_raider_psycho",
+    "name": "Рейдер-психопат",
+    "level": 2,
+    "category": "human",
+    "vulnerableZones": [
+      "torso",
+      "legs"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "aggressive"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 1,
+    "spriteKey": "enemy_raider_psycho"
+  },
+  {
+    "id": "enemy_raider_scum",
+    "name": "Рейдер-головорез",
+    "level": 1,
+    "category": "human",
+    "vulnerableZones": [
+      "head",
+      "torso"
+    ],
+    "hitsToDefeat": 1,
+    "damage": 1,
+    "traits": [
+      "armored",
+      "ranged"
+    ],
+    "xpReward": 1,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_raider_scum"
+  },
+  {
+    "id": "enemy_regulator",
+    "name": "Регулятор",
+    "level": 2,
+    "category": "human",
+    "vulnerableZones": [
+      "torso",
+      "legs"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "ranged"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 1,
+    "spriteKey": "enemy_regulator"
+  },
+  {
+    "id": "enemy_deathclaw",
+    "name": "Коготь смерти",
+    "level": 3,
+    "category": "creature",
+    "vulnerableZones": [
+      "torso"
+    ],
+    "hitsToDefeat": 3,
+    "damage": 3,
+    "traits": [
+      "aggressive"
+    ],
+    "xpReward": 3,
+    "capsReward": 0,
+    "lootRewardCount": 1,
+    "spriteKey": "enemy_deathclaw"
+  },
+  {
+    "id": "enemy_glowing_one",
+    "name": "Светящийся гуль",
+    "level": 2,
+    "category": "ghoul",
+    "vulnerableZones": [
+      "head"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "aggressive",
+      "irradiated"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_glowing_one"
+  },
+  {
+    "id": "enemy_mirelurk_queen",
+    "name": "Королева болотников",
+    "level": 3,
+    "category": "creature",
+    "vulnerableZones": [
+      "head",
+      "legs"
+    ],
+    "hitsToDefeat": 3,
+    "damage": 3,
+    "traits": [
+      "armored",
+      "irradiated"
+    ],
+    "xpReward": 3,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_mirelurk_queen"
+  },
+  {
+    "id": "enemy_yao_guai",
+    "name": "Яо-гай",
+    "level": 2,
+    "category": "creature",
+    "vulnerableZones": [
+      "torso"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "aggressive",
+      "armored"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_yao_guai"
+  },
+  {
+    "id": "enemy_mister_gutsy",
+    "name": "Мистер Храбрец",
+    "level": 2,
+    "category": "robot",
+    "vulnerableZones": [
+      "torso"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "ranged"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_mister_gutsy"
+  },
+  {
+    "id": "enemy_protectron_medic",
+    "name": "Протектрон-медик",
+    "level": 2,
+    "category": "robot",
+    "vulnerableZones": [
+      "torso"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "armored"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 1,
+    "spriteKey": "enemy_protectron_medic"
+  },
+  {
+    "id": "enemy_robobrain",
+    "name": "Робомозг",
+    "level": 2,
+    "category": "robot",
+    "vulnerableZones": [
+      "torso"
+    ],
+    "hitsToDefeat": 2,
+    "damage": 2,
+    "traits": [
+      "aggressive",
+      "ranged"
+    ],
+    "xpReward": 2,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_robobrain"
+  },
+  {
+    "id": "enemy_sentry_bot",
+    "name": "Робот-охранник",
+    "level": 3,
+    "category": "robot",
+    "vulnerableZones": [
+      "torso"
+    ],
+    "hitsToDefeat": 3,
+    "damage": 3,
+    "traits": [
+      "aggressive",
+      "ranged"
+    ],
+    "xpReward": 3,
+    "capsReward": 0,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_sentry_bot"
+  },
+  {
+    "id": "enemy_super_mutant_behemoth",
+    "name": "Супермутант-чудовище",
+    "level": 3,
+    "category": "super_mutant",
+    "vulnerableZones": [
+      "head",
+      "torso"
+    ],
+    "hitsToDefeat": 3,
+    "damage": 3,
+    "traits": [],
+    "xpReward": 3,
+    "capsReward": 3,
+    "lootRewardCount": 0,
+    "spriteKey": "enemy_super_mutant_behemoth"
+  },
+  {
+    "id": "enemy_super_mutant_brute",
+    "name": "Супермутант-громила",
+    "level": 3,
+    "category": "super_mutant",
+    "vulnerableZones": [
+      "torso"
+    ],
+    "hitsToDefeat": 3,
+    "damage": 3,
+    "traits": [
+      "aggressive"
+    ],
+    "xpReward": 3,
+    "capsReward": 0,
+    "lootRewardCount": 1,
+    "spriteKey": "enemy_super_mutant_brute"
+  },
+  {
+    "id": "enemy_super_mutant_overlord",
+    "name": "Супермутант-предводитель",
+    "level": 3,
+    "category": "super_mutant",
+    "vulnerableZones": [
+      "head"
+    ],
+    "hitsToDefeat": 3,
+    "damage": 3,
+    "traits": [],
+    "xpReward": 3,
+    "capsReward": 0,
+    "lootRewardCount": 1,
+    "spriteKey": "enemy_super_mutant_overlord"
+  },
+  {
+    "id": "enemy_super_mutant_skirmisher",
+    "name": "Супермутант-застрельщик",
+    "level": 3,
+    "category": "super_mutant",
+    "vulnerableZones": [
+      "head",
+      "torso"
+    ],
+    "hitsToDefeat": 3,
+    "damage": 3,
+    "traits": [
+      "ranged"
+    ],
+    "xpReward": 3,
+    "capsReward": 0,
+    "lootRewardCount": 1,
+    "spriteKey": "enemy_super_mutant_skirmisher"
+  }
+]

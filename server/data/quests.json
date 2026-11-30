@@ -1,0 +1,3445 @@
+[
+  {
+    "id": "014",
+    "deck": "main",
+    "title": "Добро пожаловать в Содружество",
+    "stage": 1,
+    "promptText": "По Пустоши ползут слухи о синтах Института, и жители поселений подозревают каждого встречного. Расследуйте правду: устраните подозрительного синта или соберите сведения в Даймонд-сити.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_crossroads_camp"
+    },
+    "choices": [
+      {
+        "id": "choice_014_1",
+        "label": "Вариант 1: 2 добычи; 1 Подземки силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Добро пожаловать в Содружество» выполнено: 2 добычи; 1 Подземки силы фракции.",
+          "addQuestIds": [
+            "067",
+            "016",
+            "015",
+            "134"
+          ],
+          "archiveQuestIds": [
+            "014"
+          ],
+          "rewards": {
+            "lootDraws": 2
+          }
+        }
+      },
+      {
+        "id": "choice_014_2",
+        "label": "Вариант 2: 1 Института силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Добро пожаловать в Содружество» выполнено: 1 Института силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "014"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "015",
+    "deck": "main",
+    "title": "Резонанс",
+    "stage": 1,
+    "promptText": "Найденный передатчик синта позволяет отследить координаты Института. Проникните через руины МИТ с помощью навыков или договоритесь в Даймонд-сити за крышки.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_015_1",
+        "label": "Вариант 1: 3 крышек; 1 Института силы фракции; OR; 2 добычи; 1 Подземки силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Резонанс» выполнено: 3 крышек; 1 Института силы фракции; OR; 2 добычи; 1 Подземки силы фракции.",
+          "addQuestIds": [
+            "067",
+            "018",
+            "019"
+          ],
+          "archiveQuestIds": [
+            "015"
+          ],
+          "rewards": {
+            "caps": 3,
+            "lootDraws": 2
+          }
+        },
+        "skillCheck": {
+          "stats": [
+            "E",
+            "I"
+          ],
+          "difficulty": 2,
+          "assistAllowed": true
+        },
+        "onFailure": {
+          "narrativeText": "Проверка для задания «Резонанс» провалена.",
+          "addQuestIds": [],
+          "archiveQuestIds": [],
+          "rewards": {
+            "hpDelta": -1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "016",
+    "deck": "main",
+    "title": "Все на борт!",
+    "stage": 1,
+    "promptText": "Барабанщик из Подземки предлагает выйти на след синта-беглеца в Даймонд-сити. Выберите, чью сторону поддержать в этом деле.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_diamond_city"
+    },
+    "choices": [
+      {
+        "id": "choice_016_1",
+        "label": "Вариант 1: 3 крышек; 1 Института силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Все на борт!» выполнено: 3 крышек; 1 Института силы фракции.",
+          "addQuestIds": [
+            "094",
+            "019",
+            "134",
+            "020"
+          ],
+          "archiveQuestIds": [
+            "016"
+          ],
+          "rewards": {
+            "caps": 3
+          }
+        }
+      },
+      {
+        "id": "choice_016_2",
+        "label": "Вариант 2: 1 Подземки силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Все на борт!» выполнено: 1 Подземки силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "016"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "018",
+    "deck": "main",
+    "title": "Раскрыть Подземку",
+    "stage": 1,
+    "promptText": "Задание «Раскрыть Подземку» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_018_1",
+        "label": "Вариант 1: 3 XP; 1 Института силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Раскрыть Подземку» выполнено: 3 XP; 1 Института силы фракции.",
+          "addQuestIds": [
+            "019"
+          ],
+          "archiveQuestIds": [
+            "018"
+          ],
+          "rewards": {
+            "xp": 3
+          }
+        }
+      },
+      {
+        "id": "choice_018_2",
+        "label": "Вариант 2: 2 Подземки силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Раскрыть Подземку» выполнено: 2 Подземки силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "018"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "019",
+    "deck": "main",
+    "title": "Полный ад",
+    "stage": 1,
+    "promptText": "Задание «Полный ад» выполняется в локации «Даймонд-сити». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_diamond_city"
+    },
+    "choices": [
+      {
+        "id": "choice_019_1",
+        "label": "Вариант 1: 3 XP; 2 Института силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Полный ад» выполнено: 3 XP; 2 Института силы фракции.",
+          "addQuestIds": [
+            "021"
+          ],
+          "archiveQuestIds": [
+            "019"
+          ],
+          "rewards": {
+            "xp": 3
+          }
+        }
+      },
+      {
+        "id": "choice_019_2",
+        "label": "Вариант 2: 2 Подземки силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Полный ад» выполнено: 2 Подземки силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "019"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "020",
+    "deck": "main",
+    "title": "Институционализация",
+    "stage": 1,
+    "promptText": "Задание «Институционализация» (доступно в Пустоши). Выберите один из доступных вариантов прохождения.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_020_1",
+        "label": "Вариант 1: 3 XP; 2 Института силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Институционализация» выполнено: 3 XP; 2 Института силы фракции.",
+          "addQuestIds": [
+            "023",
+            "107",
+            "028",
+            "148"
+          ],
+          "archiveQuestIds": [
+            "020"
+          ],
+          "rewards": {
+            "xp": 3
+          }
+        },
+        "skillCheck": {
+          "stats": [
+            "P",
+            "E"
+          ],
+          "difficulty": 2,
+          "assistAllowed": true
+        },
+        "onFailure": {
+          "narrativeText": "Проверка для задания «Институционализация» провалена.",
+          "addQuestIds": [],
+          "archiveQuestIds": [],
+          "rewards": {
+            "hpDelta": -1
+          }
+        }
+      },
+      {
+        "id": "choice_020_2",
+        "label": "Вариант 2: 1 Подземки силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Институционализация» выполнено: 1 Подземки силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "020"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "021",
+    "deck": "main",
+    "title": "Бункер-Хилл",
+    "stage": 1,
+    "promptText": "Задание «Бункер-Хилл» выполняется в локации «Штаб Подземки». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_railroad"
+    },
+    "choices": [
+      {
+        "id": "choice_021_1",
+        "label": "Вариант 1: 2 Института силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Бункер-Хилл» выполнено: 2 Института силы фракции.",
+          "addQuestIds": [
+            "024",
+            "025"
+          ],
+          "archiveQuestIds": [
+            "021"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_021_2",
+        "label": "Вариант 2: 2 Подземки силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Бункер-Хилл» выполнено: 2 Подземки силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "021"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "023",
+    "deck": "main",
+    "title": "Молекулярный уровень",
+    "stage": 1,
+    "promptText": "Задание «Молекулярный уровень» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_023_1",
+        "label": "Вариант 1: 3 Института силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Молекулярный уровень» выполнено: 3 Института силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "023"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_023_2",
+        "label": "Вариант 2: 2 Подземки силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Молекулярный уровень» выполнено: 2 Подземки силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "023"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "024",
+    "deck": "main",
+    "title": "Под откос",
+    "stage": 1,
+    "promptText": "Задание «Под откос» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_024_1",
+        "label": "Вариант 1: 4 Института силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Под откос» выполнено: 4 Института силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "024"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_024_2",
+        "label": "Вариант 2: 1 Подземки силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Под откос» выполнено: 1 Подземки силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "024"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "025",
+    "deck": "main",
+    "title": "Минитмены",
+    "stage": 1,
+    "promptText": "Задание «Минитмены» выполняется в локации «Перехватчик сигналов». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_signal_interceptor"
+    },
+    "choices": [
+      {
+        "id": "choice_025_1",
+        "label": "Вариант 1: 3 Института силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Минитмены» выполнено: 3 Института силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "025"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_025_2",
+        "label": "Вариант 2: 3 Подземки силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Минитмены» выполнено: 3 Подземки силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "025"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "028",
+    "deck": "main",
+    "title": "Ядерный вариант",
+    "stage": 1,
+    "promptText": "Задание «Ядерный вариант» (локация: «Штаб Подземки»). Выполните условия задания или выберите один из вариантов развития событий.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_railroad"
+    },
+    "choices": [
+      {
+        "id": "choice_028_1",
+        "label": "Вариант 1: 1 Института силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Ядерный вариант» выполнено: 1 Института силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "028"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_028_2",
+        "label": "Вариант 2: 4 Подземки силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Ядерный вариант» выполнено: 4 Подземки силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "028"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "067",
+    "deck": "side",
+    "title": "Слухи об Убежище",
+    "stage": 1,
+    "promptText": "Задание «Слухи об Убежище» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_067_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Слухи об Убежище» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "067"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "068",
+    "deck": "side",
+    "title": "Признаки жизни",
+    "stage": 1,
+    "promptText": "Задание «Признаки жизни» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_068_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Признаки жизни» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "068"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_068_2",
+        "label": "Вариант 2: 4 XP",
+        "onSuccess": {
+          "narrativeText": "Задание «Признаки жизни» выполнено: 4 XP.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "068"
+          ],
+          "rewards": {
+            "xp": 4
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "069",
+    "deck": "side",
+    "title": "Вскрыть!",
+    "stage": 1,
+    "promptText": "Задание «Вскрыть!» выполняется в локации «Заправка «Красная ракета»». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_red_rocket_station"
+    },
+    "choices": [
+      {
+        "id": "choice_069_1",
+        "label": "Вариант 1: 4 XP",
+        "onSuccess": {
+          "narrativeText": "Задание «Вскрыть!» выполнено: 4 XP.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "069"
+          ],
+          "rewards": {
+            "xp": 4
+          }
+        }
+      },
+      {
+        "id": "choice_069_2",
+        "label": "Вариант 2: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Вскрыть!» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "069"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "094",
+    "deck": "side",
+    "title": "Дети Атома",
+    "stage": 1,
+    "promptText": "Задание «Дети Атома» выполняется в локации «Ферма Хофмана». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_hofmann_farm"
+    },
+    "choices": [
+      {
+        "id": "choice_094_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Дети Атома» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "094"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "095",
+    "deck": "side",
+    "title": "Растущая паства",
+    "stage": 1,
+    "promptText": "Задание «Растущая паства» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_095_1",
+        "label": "Вариант 1: Спутник",
+        "onSuccess": {
+          "narrativeText": "Задание «Растущая паства» выполнено: Спутник.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "095"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_095_2",
+        "label": "Вариант 2: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Растущая паства» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "095"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "096",
+    "deck": "side",
+    "title": "Присоединяйся к нам!",
+    "stage": 1,
+    "promptText": "Задание «Присоединяйся к нам!» выполняется в локации «Ферма Хофмана». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_hofmann_farm"
+    },
+    "choices": [
+      {
+        "id": "choice_096_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Присоединяйся к нам!» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "096"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "097",
+    "deck": "side",
+    "title": "Пустошь светится",
+    "stage": 1,
+    "promptText": "Задание «Пустошь светится» выполняется в локации «Поместье Пендлтон». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_pendleton_estate"
+    },
+    "choices": [
+      {
+        "id": "choice_097_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Пустошь светится» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "097"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_097_2",
+        "label": "Вариант 2: 1 влияния + ««Шиш-кебаб»» уникальная карта",
+        "onSuccess": {
+          "narrativeText": "Задание «Пустошь светится» выполнено: 1 влияния + ««Шиш-кебаб»» уникальная карта.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "097"
+          ],
+          "rewards": {
+            "influence": 1,
+            "specificLootIds": [
+              "loot_shishkebab"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "098",
+    "deck": "side",
+    "title": "Последние фанатики",
+    "stage": 1,
+    "promptText": "Задание «Последние фанатики» выполняется в локации «Атомная бомба». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_bomb"
+    },
+    "choices": [
+      {
+        "id": "choice_098_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Последние фанатики» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "098"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "099",
+    "deck": "side",
+    "title": "Остатки культа",
+    "stage": 1,
+    "promptText": "Задание «Остатки культа» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_099_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Остатки культа» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "099"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "107",
+    "deck": "side",
+    "title": "Прибытие дирижабля Братства",
+    "stage": 1,
+    "promptText": "Задание «Прибытие дирижабля Братства» выполняется в локации «Дирижабль Братства». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_airship"
+    },
+    "choices": [
+      {
+        "id": "choice_107_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Прибытие дирижабля Братства» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "107"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_107_2",
+        "label": "Вариант 2: ««Силовая броня T-60e»» уникальная карта",
+        "onSuccess": {
+          "narrativeText": "Задание «Прибытие дирижабля Братства» выполнено: ««Силовая броня T-60e»» уникальная карта.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "107"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "108",
+    "deck": "side",
+    "title": "Исследования и разработки",
+    "stage": 1,
+    "promptText": "Задание «Исследования и разработки» выполняется в локации «Дирижабль Братства». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_airship"
+    },
+    "choices": [
+      {
+        "id": "choice_108_1",
+        "label": "Вариант 1: ««Силовая броня T-60e»» уникальная карта",
+        "onSuccess": {
+          "narrativeText": "Задание «Исследования и разработки» выполнено: ««Силовая броня T-60e»» уникальная карта.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "108"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "109",
+    "deck": "side",
+    "title": "Контроль Братства",
+    "stage": 1,
+    "promptText": "Задание «Контроль Братства» выполняется в локации «Дирижабль Братства». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_airship"
+    },
+    "choices": [
+      {
+        "id": "choice_109_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Контроль Братства» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "109"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "111",
+    "deck": "side",
+    "title": "Остаёмся здесь",
+    "stage": 1,
+    "promptText": "Задание «Остаёмся здесь» выполняется в локации «Дирижабль Братства». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_airship"
+    },
+    "choices": [
+      {
+        "id": "choice_111_1",
+        "label": "Вариант 1: 4 крышек + 2 XP",
+        "onSuccess": {
+          "narrativeText": "Задание «Остаёмся здесь» выполнено: 4 крышек + 2 XP.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "111"
+          ],
+          "rewards": {
+            "xp": 2,
+            "caps": 4
+          }
+        }
+      },
+      {
+        "id": "choice_111_2",
+        "label": "Вариант 2: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Остаёмся здесь» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "111"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "125",
+    "deck": "side",
+    "title": "Неорганизованная преступность",
+    "stage": 1,
+    "promptText": "Задание «Неорганизованная преступность» выполняется в локации «Лагерь рейдеров». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_raider_camp"
+    },
+    "choices": [
+      {
+        "id": "choice_125_1",
+        "label": "Вариант 1: 1 влияния + жетон «Кумир»",
+        "onSuccess": {
+          "narrativeText": "Задание «Неорганизованная преступность» выполнено: 1 влияния + жетон «Кумир».",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "125"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_125_2",
+        "label": "Вариант 2: 1 влияния + жетон «Изгой»",
+        "onSuccess": {
+          "narrativeText": "Задание «Неорганизованная преступность» выполнено: 1 влияния + жетон «Изгой».",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "125"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "126",
+    "deck": "side",
+    "title": "В тенях",
+    "stage": 1,
+    "promptText": "Задание «В тенях» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_126_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «В тенях» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "126"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "128",
+    "deck": "side",
+    "title": "Вступить в Семью",
+    "stage": 1,
+    "promptText": "Задание «Вступить в Семью» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_128_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Вступить в Семью» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "128"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "130",
+    "deck": "side",
+    "title": "Отличные новости, народ!",
+    "stage": 1,
+    "promptText": "Задание «Отличные новости, народ!» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_130_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Отличные новости, народ!» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "130"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "134",
+    "deck": "side",
+    "title": "Плоть и кости",
+    "stage": 1,
+    "promptText": "Задание «Плоть и кости» (доступно в Пустоши). Выберите один из доступных вариантов прохождения.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_134_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Плоть и кости» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "134"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "136",
+    "deck": "side",
+    "title": "Обмануты!",
+    "stage": 1,
+    "promptText": "Задание «Обмануты!» выполняется в локации «Эшбери-роуд». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_ashbury_road"
+    },
+    "choices": [
+      {
+        "id": "choice_136_1",
+        "label": "Вариант 1: 3 XP",
+        "onSuccess": {
+          "narrativeText": "Задание «Обмануты!» выполнено: 3 XP.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "136"
+          ],
+          "rewards": {
+            "xp": 3
+          }
+        }
+      },
+      {
+        "id": "choice_136_2",
+        "label": "Вариант 2: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Обмануты!» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "136"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "137",
+    "deck": "side",
+    "title": "На лезвии ножа",
+    "stage": 1,
+    "promptText": "Задание «На лезвии ножа» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_137_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «На лезвии ножа» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "137"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "138",
+    "deck": "side",
+    "title": "Безопасный маршрут",
+    "stage": 1,
+    "promptText": "Задание «Безопасный маршрут» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_138_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Безопасный маршрут» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "138"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "139",
+    "deck": "side",
+    "title": "На охоте",
+    "stage": 1,
+    "promptText": "Задание «На охоте» выполняется в локации «Лагерь супермутантов». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_super_mutant_camp"
+    },
+    "choices": [
+      {
+        "id": "choice_139_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «На охоте» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "139"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "148",
+    "deck": "side",
+    "title": "Мятежный винтокрыл",
+    "stage": 1,
+    "promptText": "Задание «Мятежный винтокрыл» выполняется в локации «Упавший винтокрыл». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_vertibird"
+    },
+    "choices": [
+      {
+        "id": "choice_148_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Мятежный винтокрыл» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "148"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "149",
+    "deck": "side",
+    "title": "В долгу у тебя",
+    "stage": 1,
+    "promptText": "Задание «В долгу у тебя» выполняется в локации «Упавший винтокрыл». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_vertibird"
+    },
+    "choices": [
+      {
+        "id": "choice_149_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «В долгу у тебя» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "149"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "150",
+    "deck": "side",
+    "title": "Некуда идти",
+    "stage": 1,
+    "promptText": "Задание «Некуда идти» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_150_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Некуда идти» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "150"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "151",
+    "deck": "side",
+    "title": "Давайте жить дружно?",
+    "stage": 1,
+    "promptText": "Задание «Давайте жить дружно?» выполняется в локации «Поместье Пендлтон». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_pendleton_estate"
+    },
+    "choices": [
+      {
+        "id": "choice_151_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Давайте жить дружно?» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "151"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "152",
+    "deck": "side",
+    "title": "Осушить болото",
+    "stage": 1,
+    "promptText": "Задание «Осушить болото» выполняется в локации «Завод «РобКо»». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_robco_factory"
+    },
+    "choices": [
+      {
+        "id": "choice_152_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Осушить болото» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "152"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "153",
+    "deck": "side",
+    "title": "Сожительство",
+    "stage": 1,
+    "promptText": "Задание «Сожительство» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_153_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Сожительство» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "153"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "157",
+    "deck": "side",
+    "title": "Руки прочь",
+    "stage": 1,
+    "promptText": "Задание «Руки прочь» выполняется в локации «Поместье Пендлтон». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_pendleton_estate"
+    },
+    "choices": [
+      {
+        "id": "choice_157_1",
+        "label": "Вариант 1: 1 влияния + 4 крышек",
+        "onSuccess": {
+          "narrativeText": "Задание «Руки прочь» выполнено: 1 влияния + 4 крышек.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "157"
+          ],
+          "rewards": {
+            "caps": 4,
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_157_2",
+        "label": "Вариант 2: «Супермолот» уникальная карта",
+        "onSuccess": {
+          "narrativeText": "Задание «Руки прочь» выполнено: «Супермолот» уникальная карта.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "157"
+          ],
+          "rewards": {
+            "specificLootIds": [
+              "loot_super_sledge"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "158",
+    "deck": "side",
+    "title": "Сломать всё",
+    "stage": 1,
+    "promptText": "Задание «Сломать всё» выполняется в локации «Башня». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_tower"
+    },
+    "choices": [
+      {
+        "id": "choice_158_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Сломать всё» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "158"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_158_2",
+        "label": "Вариант 2: жетон «Кумир» + «Супермолот» уникальная карта",
+        "onSuccess": {
+          "narrativeText": "Задание «Сломать всё» выполнено: жетон «Кумир» + «Супермолот» уникальная карта.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "158"
+          ],
+          "rewards": {
+            "specificLootIds": [
+              "loot_super_sledge"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "159",
+    "deck": "side",
+    "title": "Время молота",
+    "stage": 1,
+    "promptText": "Задание «Время молота» выполняется в локации «Поместье Пендлтон». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_pendleton_estate"
+    },
+    "choices": [
+      {
+        "id": "choice_159_1",
+        "label": "Вариант 1: 1 влияния + жетон «Изгой»",
+        "onSuccess": {
+          "narrativeText": "Задание «Время молота» выполнено: 1 влияния + жетон «Изгой».",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "159"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_159_2",
+        "label": "Вариант 2: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Время молота» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "159"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "029",
+    "deck": "main",
+    "title": "Добро пожаловать в Фар-Харбор",
+    "stage": 1,
+    "promptText": "Над островом Фар-Харбор сгущается радиоактивный туман. Местные жители и культ Детей Атома борются за влияние — выберите первый шаг в расследовании.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_crossroads_camp"
+    },
+    "choices": [
+      {
+        "id": "choice_029_1",
+        "label": "Вариант 1: 2 добычи; 1 Фар-Харбора силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Добро пожаловать в Фар-Харбор» выполнено: 2 добычи; 1 Фар-Харбора силы фракции.",
+          "addQuestIds": [
+            "030"
+          ],
+          "archiveQuestIds": [
+            "029"
+          ],
+          "rewards": {
+            "lootDraws": 2
+          }
+        }
+      },
+      {
+        "id": "choice_029_2",
+        "label": "Вариант 2: 1 Детей Атома силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Добро пожаловать в Фар-Харбор» выполнено: 1 Детей Атома силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "029"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "030",
+    "deck": "main",
+    "title": "Странные машины",
+    "stage": 1,
+    "promptText": "Задание «Странные машины» выполняется в локации «Лагерь на перекрёстке». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_crossroads_camp"
+    },
+    "choices": [
+      {
+        "id": "choice_030_1",
+        "label": "Вариант 1: 2 XP",
+        "onSuccess": {
+          "narrativeText": "Задание «Странные машины» выполнено: 2 XP.",
+          "addQuestIds": [
+            "033"
+          ],
+          "archiveQuestIds": [
+            "030"
+          ],
+          "rewards": {
+            "xp": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "032",
+    "deck": "main",
+    "title": "Принять сияние",
+    "stage": 1,
+    "promptText": "Задание «Принять сияние» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_032_1",
+        "label": "Вариант 1: 3 XP; 1 Фар-Харбора силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Принять сияние» выполнено: 3 XP; 1 Фар-Харбора силы фракции.",
+          "addQuestIds": [
+            "033"
+          ],
+          "archiveQuestIds": [
+            "032"
+          ],
+          "rewards": {
+            "xp": 3
+          }
+        }
+      },
+      {
+        "id": "choice_032_2",
+        "label": "Вариант 2: 1 Детей Атома силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Принять сияние» выполнено: 1 Детей Атома силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "032"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "033",
+    "deck": "main",
+    "title": "Последний бастион",
+    "stage": 1,
+    "promptText": "Задание «Последний бастион» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_033_1",
+        "label": "Вариант 1: 2 XP; 1 Фар-Харбора силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Последний бастион» выполнено: 2 XP; 1 Фар-Харбора силы фракции.",
+          "addQuestIds": [
+            "034"
+          ],
+          "archiveQuestIds": [
+            "033"
+          ],
+          "rewards": {
+            "xp": 2
+          }
+        }
+      },
+      {
+        "id": "choice_033_2",
+        "label": "Вариант 2: 1 Детей Атома силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Последний бастион» выполнено: 1 Детей Атома силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "033"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "034",
+    "deck": "main",
+    "title": "Удушливый туман",
+    "stage": 1,
+    "promptText": "Задание «Удушливый туман» выполняется в локации «Фар-Харбор». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_far_harbor"
+    },
+    "choices": [
+      {
+        "id": "choice_034_1",
+        "label": "Вариант 1: 3 XP; 1 силы фракции Фар-Харбор",
+        "onSuccess": {
+          "narrativeText": "Задание «Удушливый туман» выполнено: 3 XP; 1 силы фракции Фар-Харбор.",
+          "addQuestIds": [
+            "035"
+          ],
+          "archiveQuestIds": [
+            "034"
+          ],
+          "rewards": {
+            "xp": 3
+          }
+        }
+      },
+      {
+        "id": "choice_034_2",
+        "label": "Вариант 2: 1 Детей Атома силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Удушливый туман» выполнено: 1 Детей Атома силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "034"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "035",
+    "deck": "main",
+    "title": "Посвящение",
+    "stage": 1,
+    "promptText": "Задание «Посвящение» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_035_1",
+        "label": "Вариант 1: 3 XP; 2 силы фракции Фар-Харбор",
+        "onSuccess": {
+          "narrativeText": "Задание «Посвящение» выполнено: 3 XP; 2 силы фракции Фар-Харбор.",
+          "addQuestIds": [
+            "036"
+          ],
+          "archiveQuestIds": [
+            "035"
+          ],
+          "rewards": {
+            "xp": 3
+          }
+        }
+      },
+      {
+        "id": "choice_035_2",
+        "label": "Вариант 2: 1 Детей Атома силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Посвящение» выполнено: 1 Детей Атома силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "035"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "036",
+    "deck": "main",
+    "title": "Проникновение",
+    "stage": 1,
+    "promptText": "Задание «Проникновение» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_036_1",
+        "label": "Вариант 1: 3 XP; 1 Фар-Харбора силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Проникновение» выполнено: 3 XP; 1 Фар-Харбора силы фракции.",
+          "addQuestIds": [
+            "037"
+          ],
+          "archiveQuestIds": [
+            "036"
+          ],
+          "rewards": {
+            "xp": 3
+          }
+        }
+      },
+      {
+        "id": "choice_036_2",
+        "label": "Вариант 2: 2 Детей Атома силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Проникновение» выполнено: 2 Детей Атома силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "036"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "037",
+    "deck": "main",
+    "title": "Акадия в беде",
+    "stage": 1,
+    "promptText": "Задание «Акадия в беде» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_037_1",
+        "label": "Вариант 1: 1 Карта замысла",
+        "onSuccess": {
+          "narrativeText": "Задание «Акадия в беде» выполнено: 1 Карта замысла.",
+          "addQuestIds": [
+            "039"
+          ],
+          "archiveQuestIds": [
+            "037"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_037_2",
+        "label": "Вариант 2: 5 крышек",
+        "onSuccess": {
+          "narrativeText": "Задание «Акадия в беде» выполнено: 5 крышек.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "037"
+          ],
+          "rewards": {
+            "caps": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "039",
+    "deck": "main",
+    "title": "Обращение в церковь",
+    "stage": 1,
+    "promptText": "Задание «Обращение в церковь» выполняется в локации «Ядро». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_nucleus"
+    },
+    "choices": [
+      {
+        "id": "choice_039_1",
+        "label": "Вариант 1: 2 Фар-Харбора силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Обращение в церковь» выполнено: 2 Фар-Харбора силы фракции.",
+          "addQuestIds": [
+            "040"
+          ],
+          "archiveQuestIds": [
+            "039"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_039_2",
+        "label": "Вариант 2: 2 Детей Атома силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Обращение в церковь» выполнено: 2 Детей Атома силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "039"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "040",
+    "deck": "main",
+    "title": "Восстановление",
+    "stage": 1,
+    "promptText": "Задание «Восстановление» выполняется в локации «Ядро». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_nucleus"
+    },
+    "choices": [
+      {
+        "id": "choice_040_1",
+        "label": "Вариант 1: 2 силы фракции Фар-Харбор",
+        "onSuccess": {
+          "narrativeText": "Задание «Восстановление» выполнено: 2 силы фракции Фар-Харбор.",
+          "addQuestIds": [
+            "041"
+          ],
+          "archiveQuestIds": [
+            "040"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_040_2",
+        "label": "Вариант 2: 2 Детей Атома силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Восстановление» выполнено: 2 Детей Атома силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "040"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "041",
+    "deck": "main",
+    "title": "Дёргая за ниточки",
+    "stage": 1,
+    "promptText": "Задание «Дёргая за ниточки» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_041_1",
+        "label": "Вариант 1: 2 силы фракции Фар-Харбор",
+        "onSuccess": {
+          "narrativeText": "Задание «Дёргая за ниточки» выполнено: 2 силы фракции Фар-Харбор.",
+          "addQuestIds": [
+            "042"
+          ],
+          "archiveQuestIds": [
+            "041"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_041_2",
+        "label": "Вариант 2: 2 силы фракции Детей Атома",
+        "onSuccess": {
+          "narrativeText": "Задание «Дёргая за ниточки» выполнено: 2 силы фракции Детей Атома.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "041"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "042",
+    "deck": "main",
+    "title": "Последний рубеж",
+    "stage": 1,
+    "promptText": "Задание «Последний рубеж» выполняется в локации «Акадия». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_acadia"
+    },
+    "choices": [
+      {
+        "id": "choice_042_1",
+        "label": "Вариант 1: 1 Фар-Харбора силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Последний рубеж» выполнено: 1 Фар-Харбора силы фракции.",
+          "addQuestIds": [
+            "043"
+          ],
+          "archiveQuestIds": [
+            "042"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_042_2",
+        "label": "Вариант 2: 3 Детей Атома силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Последний рубеж» выполнено: 3 Детей Атома силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "042"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "043",
+    "deck": "main",
+    "title": "Прими это!",
+    "stage": 1,
+    "promptText": "Задание «Прими это!» выполняется в локации «Завод «РобКо»». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_robco_factory"
+    },
+    "choices": [
+      {
+        "id": "choice_043_1",
+        "label": "Вариант 1: 3 Фар-Харбора силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Прими это!» выполнено: 3 Фар-Харбора силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "043"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_043_2",
+        "label": "Вариант 2: 1 Детей Атома силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Прими это!» выполнено: 1 Детей Атома силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "043"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "044",
+    "deck": "main",
+    "title": "Добро пожаловать в Столичную Пустошь",
+    "stage": 1,
+    "promptText": "Столичная Пустошь охвачена противостоянием Братства Стали и Анклава. Изучите обломки у Мегатонны и соберите разведданные.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_megaton"
+    },
+    "choices": [
+      {
+        "id": "choice_044_1",
+        "label": "Вариант 1: 2 добычи; 1 Анклава силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Добро пожаловать в Столичную Пустошь» выполнено: 2 добычи; 1 Анклава силы фракции.",
+          "addQuestIds": [
+            "045",
+            "101",
+            "048",
+            "067"
+          ],
+          "archiveQuestIds": [
+            "044"
+          ],
+          "rewards": {
+            "lootDraws": 2
+          }
+        }
+      },
+      {
+        "id": "choice_044_2",
+        "label": "Вариант 2: 1 Братства Стали силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Добро пожаловать в Столичную Пустошь» выполнено: 1 Братства Стали силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "044"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "045",
+    "deck": "main",
+    "title": "Национальные сокровища",
+    "stage": 1,
+    "promptText": "Задание «Национальные сокровища» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_045_1",
+        "label": "Вариант 1: 3 XP",
+        "onSuccess": {
+          "narrativeText": "Задание «Национальные сокровища» выполнено: 3 XP.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "045"
+          ],
+          "rewards": {
+            "xp": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "048",
+    "deck": "main",
+    "title": "Сомнительная наводка",
+    "stage": 1,
+    "promptText": "Задание «Сомнительная наводка» выполняется в локации «Обломки». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_wreck"
+    },
+    "choices": [
+      {
+        "id": "choice_048_1",
+        "label": "Вариант 1: 3 XP",
+        "onSuccess": {
+          "narrativeText": "Задание «Сомнительная наводка» выполнено: 3 XP.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "048"
+          ],
+          "rewards": {
+            "xp": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "049",
+    "deck": "main",
+    "title": "Ещё один серебряный доллар",
+    "stage": 1,
+    "promptText": "Задание «Ещё один серебряный доллар» выполняется в локации «Проект «Чистота»». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_project_purity"
+    },
+    "choices": [
+      {
+        "id": "choice_049_1",
+        "label": "Вариант 1: 3 XP",
+        "onSuccess": {
+          "narrativeText": "Задание «Ещё один серебряный доллар» выполнено: 3 XP.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "049"
+          ],
+          "rewards": {
+            "xp": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "050",
+    "deck": "main",
+    "title": "Какого Фокса?!",
+    "stage": 1,
+    "promptText": "Задание «Какого Фокса?!» выполняется в локации «Лагерь супермутантов». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_super_mutant_camp"
+    },
+    "choices": [
+      {
+        "id": "choice_050_1",
+        "label": "Вариант 1: 3 XP",
+        "onSuccess": {
+          "narrativeText": "Задание «Какого Фокса?!» выполнено: 3 XP.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "050"
+          ],
+          "rewards": {
+            "xp": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "051",
+    "deck": "main",
+    "title": "Дай мне свободу",
+    "stage": 1,
+    "promptText": "Задание «Дай мне свободу» выполняется в локации «Завод «РобКо»». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_robco_factory"
+    },
+    "choices": [
+      {
+        "id": "choice_051_1",
+        "label": "Вариант 1: 1 Анклава силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Дай мне свободу» выполнено: 1 Анклава силы фракции.",
+          "addQuestIds": [
+            "054"
+          ],
+          "archiveQuestIds": [
+            "051"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_051_2",
+        "label": "Вариант 2: 2 Братства Стали силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Дай мне свободу» выполнено: 2 Братства Стали силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "051"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "052",
+    "deck": "main",
+    "title": "Спящий гигант",
+    "stage": 1,
+    "promptText": "Задание «Спящий гигант» выполняется в локации «Завод «РобКо»». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_robco_factory"
+    },
+    "choices": [
+      {
+        "id": "choice_052_1",
+        "label": "Вариант 1: 2 Анклава силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Спящий гигант» выполнено: 2 Анклава силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "052"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_052_2",
+        "label": "Вариант 2: 1 Братства Стали силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «Спящий гигант» выполнено: 1 Братства Стали силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "052"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "054",
+    "deck": "main",
+    "title": "...Или дайте мне смерть",
+    "stage": 1,
+    "promptText": "Задание «...Или дайте мне смерть» выполняется в локации «Башня». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_tower"
+    },
+    "choices": [
+      {
+        "id": "choice_054_1",
+        "label": "Вариант 1: 1 Анклава силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «...Или дайте мне смерть» выполнено: 1 Анклава силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "054"
+          ],
+          "rewards": {}
+        }
+      },
+      {
+        "id": "choice_054_2",
+        "label": "Вариант 2: 2 Братства Стали силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «...Или дайте мне смерть» выполнено: 2 Братства Стали силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "054"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "055",
+    "deck": "main",
+    "title": "...И справедливость для всех",
+    "stage": 1,
+    "promptText": "Задание «...И справедливость для всех» выполняется в локации «Проект «Чистота»». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_project_purity"
+    },
+    "choices": [
+      {
+        "id": "choice_055_1",
+        "label": "Вариант 1: 1 Анклава силы фракции за каждые 10 потраченных крышек",
+        "onSuccess": {
+          "narrativeText": "Задание «...И справедливость для всех» выполнено: 1 Анклава силы фракции за каждые 10 потраченных крышек.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "055"
+          ],
+          "rewards": {
+            "caps": 10
+          }
+        }
+      },
+      {
+        "id": "choice_055_2",
+        "label": "Вариант 2: 4 [Братства Стали силы фракции",
+        "onSuccess": {
+          "narrativeText": "Задание «...И справедливость для всех» выполнено: 4 [Братства Стали силы фракции.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "055"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "101",
+    "deck": "side",
+    "title": "Не говорю, что это пришельцы...",
+    "stage": 1,
+    "promptText": "Задание «Не говорю, что это пришельцы...» выполняется в локации «Шоссе 74». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_highway_74"
+    },
+    "choices": [
+      {
+        "id": "choice_101_1",
+        "label": "Вариант 1: 1 влияния + 1 добычи",
+        "onSuccess": {
+          "narrativeText": "Задание «Не говорю, что это пришельцы...» выполнено: 1 влияния + 1 добычи.",
+          "addQuestIds": [
+            "102"
+          ],
+          "archiveQuestIds": [
+            "101"
+          ],
+          "rewards": {
+            "lootDraws": 1,
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_101_2",
+        "label": "Вариант 2: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Не говорю, что это пришельцы...» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "101"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "102",
+    "deck": "side",
+    "title": "...Но это были пришельцы",
+    "stage": 1,
+    "promptText": "Задание «...Но это были пришельцы» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_102_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «...Но это были пришельцы» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "102"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "112",
+    "deck": "side",
+    "title": "Болезнь роста",
+    "stage": 1,
+    "promptText": "Задание «Болезнь роста» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_112_1",
+        "label": "Вариант 1: 1 влияния + 2 добычи",
+        "onSuccess": {
+          "narrativeText": "Задание «Болезнь роста» выполнено: 1 влияния + 2 добычи.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "112"
+          ],
+          "rewards": {
+            "lootDraws": 2,
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_112_2",
+        "label": "Вариант 2: 1 влияния + 3 крышек",
+        "onSuccess": {
+          "narrativeText": "Задание «Болезнь роста» выполнено: 1 влияния + 3 крышек.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "112"
+          ],
+          "rewards": {
+            "caps": 3,
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "113",
+    "deck": "side",
+    "title": "Научи человека ловить рыбу...",
+    "stage": 1,
+    "promptText": "Задание «Научи человека ловить рыбу...» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_113_1",
+        "label": "Вариант 1: 1 влияния + 2 крышек",
+        "onSuccess": {
+          "narrativeText": "Задание «Научи человека ловить рыбу...» выполнено: 1 влияния + 2 крышек.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "113"
+          ],
+          "rewards": {
+            "caps": 2,
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_113_2",
+        "label": "Вариант 2: 1 влияния + 2 XP",
+        "onSuccess": {
+          "narrativeText": "Задание «Научи человека ловить рыбу...» выполнено: 1 влияния + 2 XP.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "113"
+          ],
+          "rewards": {
+            "xp": 2,
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "114",
+    "deck": "side",
+    "title": "Кровь за кровь",
+    "stage": 1,
+    "promptText": "Задание «Кровь за кровь» выполняется в локации «Лагерь рейдеров». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_raider_camp"
+    },
+    "choices": [
+      {
+        "id": "choice_114_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Кровь за кровь» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "114"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_114_2",
+        "label": "Вариант 2: 1 влияния + жетон «Изгой»",
+        "onSuccess": {
+          "narrativeText": "Задание «Кровь за кровь» выполнено: 1 влияния + жетон «Изгой».",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "114"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "115",
+    "deck": "side",
+    "title": "Охота",
+    "stage": 1,
+    "promptText": "Задание «Охота» выполняется в локации «Поместье Пендлтон». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_pendleton_estate"
+    },
+    "choices": [
+      {
+        "id": "choice_115_1",
+        "label": "Вариант 1: 1 влияния + жетон «Кумир»",
+        "onSuccess": {
+          "narrativeText": "Задание «Охота» выполнено: 1 влияния + жетон «Кумир».",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "115"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "116",
+    "deck": "side",
+    "title": "День сбора дани",
+    "stage": 1,
+    "promptText": "Задание «День сбора дани» выполняется в локации «Лагерь рейдеров». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_raider_camp"
+    },
+    "choices": [
+      {
+        "id": "choice_116_1",
+        "label": "Вариант 1: 1 влияния + 3 добычи",
+        "onSuccess": {
+          "narrativeText": "Задание «День сбора дани» выполнено: 1 влияния + 3 добычи.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "116"
+          ],
+          "rewards": {
+            "lootDraws": 3,
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_116_2",
+        "label": "Вариант 2: 1 влияния + 4 крышек",
+        "onSuccess": {
+          "narrativeText": "Задание «День сбора дани» выполнено: 1 влияния + 4 крышек.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "116"
+          ],
+          "rewards": {
+            "caps": 4,
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "117",
+    "deck": "side",
+    "title": "Лихорадка ВРЭ",
+    "stage": 1,
+    "promptText": "Задание «Лихорадка ВРЭ» выполняется в локации «Лагерь рейдеров». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_raider_camp"
+    },
+    "choices": [
+      {
+        "id": "choice_117_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Лихорадка ВРЭ» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "117"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_117_2",
+        "label": "Вариант 2: 1 влияния + 2 добычи",
+        "onSuccess": {
+          "narrativeText": "Задание «Лихорадка ВРЭ» выполнено: 1 влияния + 2 добычи.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "117"
+          ],
+          "rewards": {
+            "lootDraws": 2,
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "118",
+    "deck": "side",
+    "title": "Больно не будет... почти",
+    "stage": 1,
+    "promptText": "Задание «Больно не будет... почти» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_118_1",
+        "label": "Вариант 1: 1 влияния + жетон «Супермутант»",
+        "onSuccess": {
+          "narrativeText": "Задание «Больно не будет... почти» выполнено: 1 влияния + жетон «Супермутант».",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "118"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_118_2",
+        "label": "Вариант 2: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Больно не будет... почти» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "118"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "119",
+    "deck": "side",
+    "title": "Безумная наука",
+    "stage": 1,
+    "promptText": "Задание «Безумная наука» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_119_1",
+        "label": "Вариант 1: 1 влияния + жетон «Супермутант» (если получает урон в бою)",
+        "onSuccess": {
+          "narrativeText": "Задание «Безумная наука» выполнено: 1 влияния + жетон «Супермутант» (если получает урон в бою).",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "119"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_119_2",
+        "label": "Вариант 2: 1 влияния + 5 крышек",
+        "onSuccess": {
+          "narrativeText": "Задание «Безумная наука» выполнено: 1 влияния + 5 крышек.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "119"
+          ],
+          "rewards": {
+            "caps": 5,
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "120",
+    "deck": "side",
+    "title": "Я монстр!",
+    "stage": 1,
+    "promptText": "Задание «Я монстр!» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_120_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Я монстр!» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "120"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      },
+      {
+        "id": "choice_120_2",
+        "label": "Вариант 2: 1 влияния + 5 крышек",
+        "onSuccess": {
+          "narrativeText": "Задание «Я монстр!» выполнено: 1 влияния + 5 крышек.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "120"
+          ],
+          "rewards": {
+            "caps": 5,
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "121",
+    "deck": "side",
+    "title": "А чего вы ожидали?",
+    "stage": 1,
+    "promptText": "Задание «А чего вы ожидали?» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_121_1",
+        "label": "Вариант 1: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «А чего вы ожидали?» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "121"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "131",
+    "deck": "side",
+    "title": "Перегрузка!",
+    "stage": 1,
+    "promptText": "Задание «Перегрузка!» (локация: «Машина»). Выполните условия задания или выберите один из вариантов развития событий.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_machine"
+    },
+    "choices": [
+      {
+        "id": "choice_131_1",
+        "label": "Вариант 1: восстановление HP + 2 радиации",
+        "onSuccess": {
+          "narrativeText": "Задание «Перегрузка!» выполнено: восстановление HP + 2 радиации.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "131"
+          ],
+          "rewards": {
+            "radiationDelta": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "132",
+    "deck": "side",
+    "title": "Облачная сеть",
+    "stage": 1,
+    "promptText": "Задание «Облачная сеть» (локация: «Машина»). Выполните условия задания или выберите один из вариантов развития событий.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_machine"
+    },
+    "choices": [
+      {
+        "id": "choice_132_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Облачная сеть» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "132"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "133",
+    "deck": "side",
+    "title": "Корабль Тесея",
+    "stage": 1,
+    "promptText": "Задание «Корабль Тесея» (локация: «Машина»). Выполните условия задания или выберите один из вариантов развития событий.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_machine"
+    },
+    "choices": [
+      {
+        "id": "choice_133_1",
+        "label": "Вариант 1: 3 урона",
+        "onSuccess": {
+          "narrativeText": "Задание «Корабль Тесея» выполнено: 3 урона.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "133"
+          ],
+          "rewards": {
+            "hpDelta": -3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "141",
+    "deck": "side",
+    "title": "Руководство по выживанию в Пустоши",
+    "stage": 1,
+    "promptText": "Задание «Руководство по выживанию в Пустоши» выполняется в локации «Супермаркет «Супер-Дупер»». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_super_duper_mart"
+    },
+    "choices": [
+      {
+        "id": "choice_141_1",
+        "label": "Вариант 1: 1 влияния + карта задания для «Руководства по выживанию»",
+        "onSuccess": {
+          "narrativeText": "Задание «Руководство по выживанию в Пустоши» выполнено: 1 влияния + карта задания для «Руководства по выживанию».",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "141"
+          ],
+          "rewards": {
+            "influence": 1,
+            "specificLootIds": [
+              "loot_wasteland_survival_guide"
+            ]
+          }
+        }
+      },
+      {
+        "id": "choice_141_2",
+        "label": "Вариант 2: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Руководство по выживанию в Пустоши» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "141"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "142",
+    "deck": "side",
+    "title": "Полная радиация",
+    "stage": 1,
+    "promptText": "Задание «Полная радиация» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_142_1",
+        "label": "Вариант 1: 1 влияния + карта задания для «Руководства по выживанию»",
+        "onSuccess": {
+          "narrativeText": "Задание «Полная радиация» выполнено: 1 влияния + карта задания для «Руководства по выживанию».",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "142"
+          ],
+          "rewards": {
+            "influence": 1,
+            "specificLootIds": [
+              "loot_wasteland_survival_guide"
+            ]
+          }
+        }
+      },
+      {
+        "id": "choice_142_2",
+        "label": "Вариант 2: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Полная радиация» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "142"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "143",
+    "deck": "side",
+    "title": "Ай!",
+    "stage": 1,
+    "promptText": "Задание «Ай!» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_143_1",
+        "label": "Вариант 1: 1 влияния + карта задания для «Руководства по выживанию»",
+        "onSuccess": {
+          "narrativeText": "Задание «Ай!» выполнено: 1 влияния + карта задания для «Руководства по выживанию».",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "143"
+          ],
+          "rewards": {
+            "influence": 1,
+            "specificLootIds": [
+              "loot_wasteland_survival_guide"
+            ]
+          }
+        }
+      },
+      {
+        "id": "choice_143_2",
+        "label": "Вариант 2: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Ай!» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "143"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "146",
+    "deck": "side",
+    "title": "Бип-буп",
+    "stage": 1,
+    "promptText": "Задание «Бип-буп» выполняется в локации «Завод «РобКо»». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_robco_factory"
+    },
+    "choices": [
+      {
+        "id": "choice_146_1",
+        "label": "Вариант 1: 1 влияния + карта задания для «Руководства по выживанию»",
+        "onSuccess": {
+          "narrativeText": "Задание «Бип-буп» выполнено: 1 влияния + карта задания для «Руководства по выживанию».",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "146"
+          ],
+          "rewards": {
+            "influence": 1,
+            "specificLootIds": [
+              "loot_wasteland_survival_guide"
+            ]
+          }
+        }
+      },
+      {
+        "id": "choice_146_2",
+        "label": "Вариант 2: 1 влияния",
+        "onSuccess": {
+          "narrativeText": "Задание «Бип-буп» выполнено: 1 влияния.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "146"
+          ],
+          "rewards": {
+            "influence": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "147",
+    "deck": "side",
+    "title": "С пылу с жару",
+    "stage": 1,
+    "promptText": "Задание «С пылу с жару» выполняется в локации «Поместье Пендлтон». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_pendleton_estate"
+    },
+    "choices": [
+      {
+        "id": "choice_147_1",
+        "label": "Вариант 1: «Руководство по выживанию» уникальная карта",
+        "onSuccess": {
+          "narrativeText": "Задание «С пылу с жару» выполнено: «Руководство по выживанию» уникальная карта.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "147"
+          ],
+          "rewards": {
+            "specificLootIds": [
+              "loot_wasteland_survival_guide"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_bear_with_me",
+    "deck": "side",
+    "title": "Медвежья услуга",
+    "stage": 1,
+    "promptText": "Задание «Медвежья услуга» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_bear_with_me_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Медвежья услуга» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_bear_with_me"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_boom",
+    "deck": "side",
+    "title": "Бум!!!",
+    "stage": 1,
+    "promptText": "Задание «Бум!!!» выполняется в локации «Завод «РобКо»». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_robco_factory"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_boom_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Бум!!!» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_boom"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_break_the_chains",
+    "deck": "side",
+    "title": "Разорвать цепи",
+    "stage": 1,
+    "promptText": "Задание «Разорвать цепи» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_break_the_chains_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Разорвать цепи» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_break_the_chains"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_chasing_static",
+    "deck": "side",
+    "title": "В погоне за помехами",
+    "stage": 1,
+    "promptText": "Задание «В погоне за помехами» выполняется в локации «Убежище 109». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_vault_109"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_chasing_static_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «В погоне за помехами» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_chasing_static"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_child_of_the_pitt",
+    "deck": "side",
+    "title": "Дитя Питта",
+    "stage": 1,
+    "promptText": "Задание «Дитя Питта» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_child_of_the_pitt_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Дитя Питта» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_child_of_the_pitt"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_crack_it_open",
+    "deck": "side",
+    "title": "Вскрыть тайник",
+    "stage": 1,
+    "promptText": "Задание «Вскрыть тайник» выполняется в локации «Заправка «Красная ракета»». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_red_rocket_station"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_crack_it_open_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Вскрыть тайник» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_crack_it_open"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_fires_of_revolution",
+    "deck": "side",
+    "title": "Огни революции",
+    "stage": 1,
+    "promptText": "Задание «Огни революции» выполняется в локации «Мост». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_bridge"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_fires_of_revolution_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Огни революции» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_fires_of_revolution"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_hippocratic_oath",
+    "deck": "side",
+    "title": "Клятва Гиппократа",
+    "stage": 1,
+    "promptText": "Задание «Клятва Гиппократа» выполняется в локации «Башня». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_tower"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_hippocratic_oath_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Клятва Гиппократа» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_hippocratic_oath"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_into_the_pitt",
+    "deck": "main",
+    "title": "Проникнуть в Питт",
+    "stage": 1,
+    "promptText": "Закопчённые руины Питта живут по жестоким законам работорговцев. Проберитесь к Эшбери-роуд, чтобы узнать обстановку среди рабов и рейдеров.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_ashbury_road"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_into_the_pitt_1",
+        "label": "Вариант 1: 2 карты добычи, 1 очко силы фракции Питта",
+        "onSuccess": {
+          "narrativeText": "Задание «Проникнуть в Питт» выполнено: 2 карты добычи, 1 очко силы фракции Питта.",
+          "addQuestIds": [
+            "quest_on_the_trail",
+            "quest_on_the_eve_of_war",
+            "067"
+          ],
+          "archiveQuestIds": [
+            "quest_into_the_pitt"
+          ],
+          "rewards": {
+            "lootDraws": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_on_the_eve_of_war",
+    "deck": "side",
+    "title": "Накануне войны",
+    "stage": 1,
+    "promptText": "Напряжение между рабами Питта и рейдерами достигло предела. Решите, кого поддержать перед началом открытого мятежа.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_ashbury_road"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_on_the_eve_of_war_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Накануне войны» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_on_the_eve_of_war"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_on_the_trail",
+    "deck": "side",
+    "title": "По следу",
+    "stage": 1,
+    "promptText": "Следы ведут к старой заправке «Красная ракета». Осмотрите окрестности и перехватите ценный груз.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_red_rocket_station"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_on_the_trail_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «По следу» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_on_the_trail"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_painful_solutions",
+    "deck": "side",
+    "title": "Болезненные решения",
+    "stage": 1,
+    "promptText": "Задание «Болезненные решения» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_painful_solutions_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Болезненные решения» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_painful_solutions"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_sepulcher",
+    "deck": "side",
+    "title": "Склеп",
+    "stage": 1,
+    "promptText": "Задание «Склеп» выполняется в локации «Склеп». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_sepulcher"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_sepulcher_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Склеп» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_sepulcher"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_serious_hardware",
+    "deck": "side",
+    "title": "Серьёзное железо",
+    "stage": 1,
+    "promptText": "Задание «Серьёзное железо» выполняется в локации «Убежище 109». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_vault_109"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_serious_hardware_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Серьёзное железо» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_serious_hardware"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_the_mothership",
+    "deck": "side",
+    "title": "Корабль пришельцев",
+    "stage": 1,
+    "promptText": "Задание «Корабль пришельцев» выполняется в локации «Корабль пришельцев». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_mothership"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_the_mothership_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Корабль пришельцев» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_the_mothership"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_up_the_chain",
+    "deck": "side",
+    "title": "Вверх по цепочке",
+    "stage": 1,
+    "promptText": "Задание «Вверх по цепочке» выполняется в локации «Мост». Примите решение или пройдите проверку характеристик, чтобы получить награду.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_the_bridge"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_up_the_chain_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Вверх по цепочке» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_up_the_chain"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_vault_84_vote",
+    "deck": "side",
+    "title": "Голосование в Убежище 84",
+    "stage": 1,
+    "promptText": "Задание «Голосование в Убежище 84» (локация: «Убежище 84»). Выполните условия задания или выберите один из вариантов развития событий.",
+    "triggerCondition": {
+      "type": "location",
+      "targetId": "tile_vault_84"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_vault_84_vote_1",
+        "label": "Вариант 1: «Пип-Бой»; до 16 XP; 6 крышек; до двух карт планов",
+        "onSuccess": {
+          "narrativeText": "Задание «Голосование в Убежище 84» выполнено: «Пип-Бой»; до 16 XP; 6 крышек; до двух карт планов.",
+          "addQuestIds": [
+            "quest_boom",
+            "quest_serious_hardware",
+            "quest_hippocratic_oath",
+            "quest_chasing_static"
+          ],
+          "archiveQuestIds": [
+            "quest_vault_84_vote"
+          ],
+          "rewards": {
+            "xp": 16,
+            "caps": 6
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "quest_war",
+    "deck": "side",
+    "title": "Война!",
+    "stage": 1,
+    "promptText": "Задание «Война!» доступно для выполнения в любой открытой локации Пустоши. Выберите подходящий способ действия.",
+    "triggerCondition": {
+      "type": "immediate"
+    },
+    "choices": [
+      {
+        "id": "choice_quest_war_1",
+        "label": "Вариант 1: Выполнить задание",
+        "onSuccess": {
+          "narrativeText": "Задание «Война!» выполнено: Выполнить задание.",
+          "addQuestIds": [],
+          "archiveQuestIds": [
+            "quest_war"
+          ],
+          "rewards": {}
+        }
+      }
+    ]
+  }
+]
