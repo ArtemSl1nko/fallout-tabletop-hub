@@ -87,6 +87,110 @@
         "tier": "red",
         "isRevealed": false,
         "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": -1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 2,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": 2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": 1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": -1,
+        "tileId": null,
+        "tier": "vault",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": -2,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": -2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": -2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": -1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
       }
     ],
     "initialEnemies": [
@@ -182,6 +286,118 @@
         "tier": "vault",
         "isRevealed": false,
         "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": -1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": -1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 2,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": 2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": 1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": -1,
+        "tileId": null,
+        "tier": "vault",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": -2,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": -2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": -2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": -1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
       }
     ],
     "initialEnemies": [
@@ -266,6 +482,126 @@
         "q": -1,
         "r": 1,
         "tileId": "tile_the_nucleus",
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": -1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": -1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 2,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": 2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": 1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": -1,
+        "tileId": null,
+        "tier": "vault",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": -2,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": -2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": -2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": -1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 1,
+        "tileId": null,
         "tier": "red",
         "isRevealed": false,
         "rotation": 0
@@ -356,6 +692,126 @@
         "tier": "red",
         "isRevealed": false,
         "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": -1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": -1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 2,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": 2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": 1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": -1,
+        "tileId": null,
+        "tier": "vault",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": -2,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": -2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": -2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": -1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
       }
     ],
     "initialEnemies": [
@@ -443,6 +899,126 @@
         "tier": "red",
         "isRevealed": false,
         "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": -1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": -1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 2,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": 2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": 1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": -1,
+        "tileId": null,
+        "tier": "vault",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": -2,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": -2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": -2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": -1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
       }
     ],
     "initialEnemies": [
@@ -527,6 +1103,126 @@
         "q": -1,
         "r": 1,
         "tileId": "tile_the_cathedral",
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": -1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": -1,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 2,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": 2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": 2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": 1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": -1,
+        "tileId": null,
+        "tier": "vault",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 2,
+        "r": -2,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 1,
+        "r": -2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": 0,
+        "r": -2,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -1,
+        "r": -1,
+        "tileId": null,
+        "tier": "red",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 0,
+        "tileId": null,
+        "tier": "green",
+        "isRevealed": false,
+        "rotation": 0
+      },
+      {
+        "q": -2,
+        "r": 1,
+        "tileId": null,
         "tier": "red",
         "isRevealed": false,
         "rotation": 0

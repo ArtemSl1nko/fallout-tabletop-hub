@@ -17,7 +17,7 @@ import type {
   ScenarioDefinition,
 } from '@shared/types';
 import { SPECIAL_NAMES } from '@shared/constants';
-import { AssetArtwork, NukaCapSvg } from '../components/fallout/AssetArtwork';
+import { NukaCap, Sprite } from '../art/Art';
 
 export interface LobbyProps {
   isConnected: boolean;
@@ -114,7 +114,7 @@ export const Lobby: React.FC<LobbyProps> = ({
 
     return (
       <div className="tabletop-surface min-h-screen flex items-center justify-center p-4 md:p-8">
-        <div className="w-full max-w-2xl cardboard-board rounded-xl p-6 md:p-8 space-y-6">
+        <div className="w-full max-w-2xl wood-panel rounded-xl p-6 md:p-8 space-y-6">
           <div className="flex items-center justify-between border-b-2 border-[#6b563c] pb-4">
             <div className="flex items-center gap-3">
               <div className="w-12 h-12 rounded-full bg-[#274c6b] border-2 border-[#e7b53b] flex items-center justify-center shadow-token">
@@ -142,6 +142,26 @@ export const Lobby: React.FC<LobbyProps> = ({
                   <span className="text-[#ff9c94]">Офлайн</span>
                 </>
               )}
+            </div>
+          </div>
+
+          {/* Box-lid hero: the survivors line up on the wasteland horizon */}
+          <div className="relative h-36 overflow-hidden rounded-lg border-[3px] border-[#1b130c] bg-gradient-to-b from-[#e8a64a] via-[#b8642a] to-[#3a2416] shadow-[inset_0_0_30px_rgba(0,0,0,0.55)]">
+            <div className="absolute left-1/2 top-4 h-24 w-24 -translate-x-1/2 rounded-full bg-[#ffe9a8] opacity-80 blur-[2px]" />
+            <svg className="absolute inset-x-0 bottom-6 h-16 w-full" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0 60 L0 38 L30 30 L42 12 L50 30 L80 26 L95 8 L102 26 L140 34 L170 20 L200 36 L240 22 L250 4 L258 22 L300 30 L330 16 L360 30 L400 24 L400 60 Z" fill="#2a1a10" opacity="0.85" />
+            </svg>
+            <div className="absolute inset-x-0 bottom-0 h-8 bg-[#1b130c]" />
+            <div className="absolute inset-x-0 bottom-2 flex items-end justify-center gap-0">
+              {characters.slice(0, 8).map((c, i) => (
+                <Sprite
+                  key={c.id}
+                  kind="characters"
+                  id={c.id}
+                  label={c.name}
+                  className={`-mx-2 drop-shadow-[0_4px_3px_rgba(0,0,0,0.6)] ${i % 2 ? 'h-20 w-20' : 'h-24 w-24'}`}
+                />
+              ))}
             </div>
           </div>
 
@@ -235,7 +255,7 @@ export const Lobby: React.FC<LobbyProps> = ({
   return (
     <div className="tabletop-surface min-h-screen p-4 md:p-6 max-w-7xl mx-auto space-y-5">
       {/* Header */}
-      <header className="cardboard-board rounded-xl p-4 flex flex-wrap items-center justify-between gap-4">
+      <header className="wood-panel rounded-xl p-4 flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center gap-4">
           <div>
             <span className="text-[10px] font-display uppercase tracking-widest text-[#cbb896] block">
@@ -310,7 +330,7 @@ export const Lobby: React.FC<LobbyProps> = ({
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
         {/* LEFT COLUMN: PLAYERS AT THE TABLE */}
-        <aside className="lg:col-span-4 cardboard-board rounded-xl p-4 space-y-4">
+        <aside className="lg:col-span-4 wood-panel rounded-xl p-4 space-y-4">
           <div className="flex items-center justify-between border-b border-[#594732] pb-2.5">
             <h2 className="font-display text-sm font-bold uppercase tracking-widest text-[#e7b53b] flex items-center gap-2">
               <Users className="w-4 h-4" />
@@ -344,6 +364,9 @@ export const Lobby: React.FC<LobbyProps> = ({
                 >
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2">
+                      {char && (
+                        <Sprite kind="characters" id={char.id} label={char.name} className="h-10 w-10 rounded-full border-2 border-[#8c7049] bg-gradient-to-b from-[#c9a26a] to-[#7a5a32]" />
+                      )}
                       <span
                         className={`w-2.5 h-2.5 rounded-full ${
                           player.isConnected ? 'bg-[#6be052]' : 'bg-[#e05b52] animate-pulse'
@@ -392,7 +415,7 @@ export const Lobby: React.FC<LobbyProps> = ({
               onClick={() => setHubTab('fallout')}
               className={`p-4 rounded-xl border-2 text-left transition flex items-center gap-3 ${
                 hubTab === 'fallout'
-                  ? 'cardboard-board border-[#e7b53b]'
+                  ? 'wood-panel border-[#e7b53b]'
                   : 'bg-[#1b1510]/80 border-[#594732] opacity-70 hover:opacity-100'
               }`}
             >
@@ -412,7 +435,7 @@ export const Lobby: React.FC<LobbyProps> = ({
               onClick={() => setHubTab('holdem')}
               className={`p-4 rounded-xl border-2 text-left transition flex items-center gap-3 ${
                 hubTab === 'holdem'
-                  ? 'cardboard-board border-[#e7b53b]'
+                  ? 'wood-panel border-[#e7b53b]'
                   : 'bg-[#1b1510]/80 border-[#594732] opacity-70 hover:opacity-100'
               }`}
             >
@@ -429,7 +452,7 @@ export const Lobby: React.FC<LobbyProps> = ({
           </div>
 
           {hubTab === 'fallout' && (
-            <div className="cardboard-board rounded-xl p-5 space-y-6">
+            <div className="wood-panel rounded-xl p-5 space-y-6">
               {/* 1. Scenarios */}
               <section className="space-y-3">
                 <div className="flex items-center justify-between">
@@ -590,11 +613,11 @@ export const Lobby: React.FC<LobbyProps> = ({
                             : 'hover:brightness-105'
                         }`}
                       >
-                        <AssetArtwork
+                        <Sprite
                           kind="characters"
                           id={char.id}
                           label={char.name}
-                          className="w-12 h-12 rounded bg-[#2d241b] border-2 border-[#8c7049] shrink-0"
+                          className="w-16 h-16 rounded-lg bg-gradient-to-b from-[#c9a26a] to-[#7a5a32] border-[3px] border-[#2a1d12] shrink-0"
                         />
                         <div className="min-w-0 flex-1 space-y-1">
                           <div className="flex items-center justify-between gap-2">
@@ -620,7 +643,7 @@ export const Lobby: React.FC<LobbyProps> = ({
                               HP {char.startingHp - char.startingRadiation}/16
                             </span>
                             <span className="px-1.5 py-0.5 rounded bg-[#241c14] text-[#f7d47c] inline-flex items-center gap-0.5">
-                              <NukaCapSvg className="w-3 h-3" />
+                              <NukaCap className="w-3 h-3" />
                               {char.startingCaps}
                             </span>
                             <span className="px-1.5 py-0.5 rounded bg-[#274c6b] text-white">
@@ -660,7 +683,7 @@ export const Lobby: React.FC<LobbyProps> = ({
           )}
 
           {hubTab === 'holdem' && (
-            <div className="cardboard-board rounded-xl p-5 space-y-5">
+            <div className="wood-panel rounded-xl p-5 space-y-5">
               <div>
                 <h3 className="font-serif text-lg font-bold text-[#fff4d6]">
                   Настройки покерного стола

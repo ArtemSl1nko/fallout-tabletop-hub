@@ -1,34 +1,20 @@
-import React, { useEffect, useState } from 'react';
-import {
-  ArrowLeft,
-  ScrollText,
-  Shield,
-  ShoppingBag,
-  Skull,
-  Sparkles,
-  Swords,
-  X,
-} from 'lucide-react';
-import type {
-  FalloutActionPayload,
-  FactionTrackState,
-  GameState,
-  LootCard,
-  QuestCard,
-  TileDefinition,
-} from '@shared/types';
-import { ActionBar } from '../components/fallout/ActionBar';
-import {
-  AssetArtwork,
-  FactionTokenSvg,
-  NukaCapSvg,
-} from '../components/fallout/AssetArtwork';
-import { CardFan } from '../components/fallout/CardFan';
-import { CharacterSheet } from '../components/fallout/CharacterSheet';
-import { CombatModal } from '../components/fallout/CombatModal';
-import { HexBoard } from '../components/fallout/HexBoard';
-import { QuestModal } from '../components/fallout/QuestModal';
-import { hexCoordKey } from '../utils/hexMath';
+import React, { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Skull, Sparkles, Trophy, X } from 'lucide-react';
+import type { EnemyInstance, FalloutActionPayload, GameState, LootCard, QuestCard, TileDefinition } from '@shared/types';
+import { VaultGear } from '../art/Art';
+import { diffGame, type GameEvent } from '../game/events';
+import { computeAffordances, getMe, hexCoordKey, isPlayersTurn } from '../game/rules';
+import { useEventSounds } from '../game/sound';
+import type { CameraCommand } from '../game/board/CameraRig';
+import { axialToWorld } from '../game/board/coords';
+import { CardHand } from '../game/hud/CardHand';
+import { CombatModal } from '../game/hud/CombatModal';
+import { CameraControls, DeckStacks, GameLog, HoverInfo, TurnBanner } from '../game/hud/Overlays';
+import { PlayerBoard } from '../game/hud/PlayerBoard';
+import { QuestModal } from '../game/hud/QuestModal';
+import { FactionTracks, ShopRow, TopBar } from '../game/hud/TopHud';
+
+const TabletopScene = lazy(() => import('../game/board/TabletopScene'));
 
 export interface FalloutGameProps {
   roomCode: string;
@@ -43,6 +29,15 @@ export interface FalloutGameProps {
   onReturnToLobby: () => void;
 }
 
+const EVENT_TTL_MS = 6000;
+
+const TableLoading: React.FC = () => (
+  <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 tabletop-surface">
+    <VaultGear className="h-16 w-16 animate-spin [animation-duration:3s]" />
+    <span className="font-display text-sm uppercase tracking-[0.3em] text-[#cbb896]">Раскладываем стол…</span>
+  </div>
+);
+
 export const FalloutGame: React.FC<FalloutGameProps> = ({
   roomCode,
   game,
@@ -55,411 +50,202 @@ export const FalloutGame: React.FC<FalloutGameProps> = ({
   onAction,
   onReturnToLobby,
 }) => {
-  const me = currentPlayerId ? game.players[currentPlayerId] ?? null : null;
-  const activePlayer =
-    game.activePlayerId && game.players[game.activePlayerId]
-      ? game.players[game.activePlayerId]
-      : null;
-
-  const [moveMode, setMoveMode] = useState<boolean>(false);
-  const [showLogPopover, setShowLogPopover] = useState<boolean>(false);
-  const [dismissedFactionRound, setDismissedFactionRound] = useState<number>(0);
-
+  const me = getMe(game, currentPlayerId);
+  const activePlayer = game.activePlayerId ? game.players[game.activePlayerId] ?? null : null;
+  const isMyTurn = isPlayersTurn(game, currentPlayerId);
   const myTile = me ? game.board[hexCoordKey(me.position)] ?? null : null;
-  const isAtSettlement = Boolean(
-    myTile?.isRevealed &&
-      (myTile.pointOfInterest?.type === 'settlement' ||
-        myTile.pointOfInterest?.type === 'crossroads')
+  const canTrade = Boolean(
+    isMyTurn && myTile?.isRevealed && (myTile.pointOfInterest?.type === 'settlement' || myTile.pointOfInterest?.type === 'crossroads')
   );
 
-  const isMyTurn = Boolean(
-    me &&
-      game.activePlayerId === me.id &&
-      game.phase === 'player_actions' &&
-      !game.activeCombat &&
-      !game.activeEncounter
-  );
-
-  const canTrade = isMyTurn && isAtSettlement;
-
+  // ---- Event stream derived from authoritative state diffs ----
+  // `events` drive sounds & banners immediately; `boardEvents` drive 3D effects
+  // and are held while a combat/encounter modal covers the table, then replayed.
+  const prevGame = useRef<GameState | null>(null);
+  const heldBoardEvents = useRef<GameEvent[]>([]);
+  const [events, setEvents] = useState<GameEvent[]>([]);
+  const [boardEvents, setBoardEvents] = useState<GameEvent[]>([]);
   useEffect(() => {
-    if (!isMyTurn) {
-      setMoveMode(false);
+    const fresh = diffGame(prevGame.current, game);
+    prevGame.current = game;
+    const now = performance.now();
+    const prune = (list: GameEvent[]) => list.filter((e) => now - e.at < EVENT_TTL_MS);
+    if (fresh.length) setEvents((cur) => [...prune(cur), ...fresh]);
+    const modalOpen = Boolean(game.activeCombat || game.activeEncounter);
+    if (modalOpen) {
+      heldBoardEvents.current.push(...fresh);
+      return;
     }
-  }, [isMyTurn]);
+    const release = [...heldBoardEvents.current, ...fresh].map((e) => ({ ...e, at: now }));
+    heldBoardEvents.current = [];
+    if (release.length) setBoardEvents((cur) => [...prune(cur), ...release]);
+  }, [game]);
+  useEventSounds(events, currentPlayerId);
 
-  const renderThinFactionTrack = (faction: FactionTrackState) => {
-    const spaces = Array.from({ length: faction.maxPosition + 1 }, (_, i) => i);
-    return (
-      <div
-        key={faction.id}
-        title={`${faction.name}: ${faction.influencePosition}/${faction.maxPosition}`}
-        className="flex items-center gap-2 bg-[#16110d]/90 border border-[#594732] rounded-full px-2.5 py-1 shadow"
-      >
-        <FactionTokenSvg symbol={faction.symbol} className="w-4 h-4 shrink-0" />
-        <span className="font-serif font-bold text-[10px] text-[#f3ead8] truncate max-w-[92px]">
-          {faction.name}
-        </span>
+  // ---- Camera ----
+  const [cameraCommand, setCameraCommand] = useState<CameraCommand | null>(null);
+  const nonce = useRef(0);
+  const sendCamera = useCallback(
+    (type: CameraCommand['type']) => {
+      const target = me ? axialToWorld(me.position) : undefined;
+      setCameraCommand({ type, nonce: ++nonce.current, target });
+    },
+    [me]
+  );
+  useEffect(() => {
+    const last = events[events.length - 1];
+    if (last?.type === 'turn' && last.playerId === currentPlayerId && me) {
+      setCameraCommand({ type: 'focus', nonce: ++nonce.current, target: axialToWorld(me.position) });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [events]);
 
-        {/* Thin Pip Track */}
-        <div className="flex items-center gap-0.5">
-          {spaces.map((step) => {
-            const occupied = faction.influencePosition === step;
-            return (
-              <div
-                key={step}
-                className={`relative w-3.5 h-3.5 rounded-full border flex items-center justify-center text-[7px] font-mono transition-all ${
-                  step <= faction.influencePosition
-                    ? 'bg-[#3d3020] border-[#e7b53b] text-[#e7b53b]'
-                    : 'bg-[#0e0b08] border-[#3a2e22] text-[#5e4d3a]'
-                }`}
-              >
-                {occupied ? (
-                  <FactionTokenSvg
-                    symbol={faction.symbol}
-                    className="w-4 h-4 scale-125 drop-shadow"
-                  />
-                ) : (
-                  step
-                )}
-              </div>
-            );
-          })}
-        </div>
-      </div>
-    );
-  };
+  // ---- Hover info ----
+  const [hoveredKey, setHoveredKey] = useState<string | null>(null);
+  const [hoveredEnemy, setHoveredEnemy] = useState<EnemyInstance | null>(null);
+  const affordances = useMemo(() => computeAffordances(game, currentPlayerId), [game, currentPlayerId]);
+  const hoveredTile = hoveredKey ? game.board[hoveredKey] ?? null : null;
+
+  // ---- Toasts ----
+  const [logOpen, setLogOpen] = useState(false);
+  const [dismissedFactionRound, setDismissedFactionRound] = useState(0);
+  const [dismissedError, setDismissedError] = useState<string | null>(null);
+  useEffect(() => {
+    if (!errorBanner) return;
+    setDismissedError(null);
+    const t = setTimeout(() => setDismissedError(errorBanner), 4500);
+    return () => clearTimeout(t);
+  }, [errorBanner]);
+  const showError = errorBanner && errorBanner !== dismissedError;
+  const factionSummary = game.lastFactionPhaseSummary && game.lastFactionPhaseSummary.round > dismissedFactionRound ? game.lastFactionPhaseSummary : null;
 
   return (
-    <div className="relative w-screen h-screen overflow-hidden tabletop-surface select-none">
-      {/* 1. FULL-VIEWPORT INTERACTIVE HEX TABLETOP */}
+    <div className="relative h-screen w-screen select-none overflow-hidden bg-[#0c0805]">
+      {/* 1. 3D TABLETOP */}
       <main className="absolute inset-0">
-        <HexBoard
-          game={game}
-          currentPlayerId={currentPlayerId}
-          moveMode={moveMode}
-          onMove={(c) => onAction({ type: 'MOVE', targetCoord: c })}
-          onExplore={(c) => onAction({ type: 'EXPLORE', targetCoord: c })}
-          onAttackEnemy={(coord, enemyInstanceId) =>
-            onAction({ type: 'START_FIGHT', targetCoord: coord, enemyInstanceId })
-          }
-          onStartQuestToken={(questId) =>
-            onAction({ type: 'START_ENCOUNTER', questId })
-          }
-          onFastTravelCamp={(coord) =>
-            onAction({ type: 'FAST_TRAVEL_CAMP', targetCoord: coord })
-          }
-        />
+        <Suspense fallback={<TableLoading />}>
+          <TabletopScene
+            game={game}
+            currentPlayerId={currentPlayerId}
+            events={boardEvents}
+            cameraCommand={cameraCommand}
+            hoveredKey={hoveredKey}
+            onHoverTile={setHoveredKey}
+            onHoverEnemy={setHoveredEnemy}
+            onMove={(c) => onAction({ type: 'MOVE', targetCoord: c })}
+            onExplore={(c) => onAction({ type: 'EXPLORE', targetCoord: c })}
+            onAttack={(c, enemyInstanceId) => onAction({ type: 'START_FIGHT', targetCoord: c, enemyInstanceId })}
+            onQuest={(questId) => onAction({ type: 'START_ENCOUNTER', questId })}
+            onFastTravel={(c) => onAction({ type: 'FAST_TRAVEL_CAMP', targetCoord: c })}
+          />
+        </Suspense>
+        <div className="table-vignette pointer-events-none absolute inset-0" />
       </main>
 
-      {/* 2. TOP COMPACT HUD: STATUS + SLIM FACTION TRACKS + 4 HOVER-ZOOM SHOP MINI-CARDS */}
-      <header className="pointer-events-none fixed top-2.5 inset-x-3 z-30 flex items-start justify-between gap-2">
-        {/* Top-Left Compact Status Pill */}
-        <div className="pointer-events-auto flex flex-col gap-1.5">
-          <div className="cardboard-board rounded-full px-3 py-1.5 flex items-center gap-2.5 text-xs shadow-lg">
-            <span className="font-mono font-bold text-[#e7b53b]">
-              {roomCode} • Р.{game.turnNumber}
-            </span>
-
-            <span
-              className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
-                isMyTurn
-                  ? 'bg-[#e7b53b] text-[#1c1510]'
-                  : 'bg-[#1b1510] text-[#cbb896] border border-[#594732]'
-              }`}
-            >
-              {isMyTurn ? 'Ваш ход' : activePlayer?.nickname ?? '—'}
-            </span>
-
-            {game.coopShield && (
-              <span
-                title="Прогресс Щита / Угроза"
-                className="px-2 py-0.5 rounded-full bg-[#244221] border border-[#65b557] text-[10px] font-bold text-[#d5ffcb] flex items-center gap-1"
-              >
-                <Shield className="w-3 h-3" />
-                {game.coopShield.progressCurrent}/{game.coopShield.progressTarget}
-                <span className="text-[#ff9b91] ml-0.5">
-                  ☠{game.coopShield.hostilePowerPosition}/
-                  {game.coopShield.hostilePowerLoseThreshold}
-                </span>
-              </span>
-            )}
-
-            <button
-              type="button"
-              onClick={() => setShowLogPopover((v) => !v)}
-              title="Журнал ходов"
-              className={`p-1 rounded-full border transition ${
-                showLogPopover
-                  ? 'bg-[#e7b53b] border-[#fff0c2] text-[#1c1510]'
-                  : 'bg-[#1b1510] border-[#594732] text-[#d8c5a0] hover:border-[#e7b53b]'
-              }`}
-            >
-              <ScrollText className="w-3.5 h-3.5" />
-            </button>
-
-            {isHost && (
-              <button
-                type="button"
-                onClick={onReturnToLobby}
-                title="В лобби"
-                className="p-1 rounded-full bg-[#1b1510] border border-[#594732] text-[#d8c5a0] hover:border-[#e7b53b]"
-              >
-                <ArrowLeft className="w-3.5 h-3.5" />
-              </button>
-            )}
-          </div>
-
-          {/* Optional Transient Log Drawer (Only open if icon clicked) */}
-          {showLogPopover && (
-            <div className="cardboard-board rounded-xl p-3 w-72 max-h-60 overflow-y-auto space-y-1.5 text-[11px] shadow-2xl">
-              <div className="flex items-center justify-between border-b border-[#594732] pb-1">
-                <span className="font-display font-bold uppercase text-[10px] text-[#e7b53b]">
-                  Хроника ({game.log.length})
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setShowLogPopover(false)}
-                  className="text-[#cbb896] hover:text-white"
-                >
-                  <X className="w-3.5 h-3.5" />
-                </button>
-              </div>
-              {[...game.log]
-                .slice(-20)
-                .reverse()
-                .map((entry) => (
-                  <div
-                    key={entry.id}
-                    className="border-l-2 border-[#8b5e1a] pl-2 text-[#d8c5a0] leading-snug"
-                  >
-                    <span className="font-mono text-[9px] text-[#e7b53b]">
-                      [Р{entry.turn}]{' '}
-                    </span>
-                    {entry.message}
-                  </div>
-                ))}
-            </div>
-          )}
+      {/* 2. TOP HUD */}
+      <header className="pointer-events-none fixed inset-x-3 top-2.5 z-30 flex items-start justify-between gap-2">
+        <div className="flex flex-col gap-1.5">
+          <TopBar
+            roomCode={roomCode}
+            game={game}
+            currentPlayerId={currentPlayerId}
+            isHost={isHost}
+            isMyTurn={isMyTurn}
+            logOpen={logOpen}
+            onToggleLog={() => setLogOpen((v) => !v)}
+            onReturnToLobby={onReturnToLobby}
+          />
+          {logOpen && <GameLog game={game} onClose={() => setLogOpen(false)} />}
         </div>
-
-        {/* Top-Center Thin Faction Tracks */}
-        <div className="pointer-events-auto hidden md:flex flex-col items-center gap-1">
-          {renderThinFactionTrack(game.factions.factionA)}
-          {renderThinFactionTrack(game.factions.factionB)}
+        <div className="hidden xl:block">
+          <FactionTracks game={game} />
         </div>
-
-        {/* Top-Right 4 Shop Mini-Cards with Hover Zoom */}
-        <div className="pointer-events-auto cardboard-board rounded-xl p-1.5 flex items-center gap-1.5 shadow-lg">
-          <div className="hidden sm:flex flex-col items-center justify-center px-1 text-[#e7b53b]">
-            <ShoppingBag className="w-4 h-4" />
-            <span
-              className={`text-[8px] font-bold uppercase mt-0.5 ${
-                canTrade ? 'text-[#7cf05e]' : 'text-[#8e7a5e]'
-              }`}
-            >
-              {canTrade ? 'Торг' : 'Магаз'}
-            </span>
-          </div>
-
-          {game.decks.shopLootIds.map((lootId, idx) => {
-            const card = lootById[lootId];
-            if (!card) return null;
-            const canBuy =
-              canTrade &&
-              me !== null &&
-              me.caps >= card.capValue &&
-              (card.isPowerArmor ||
-                me.inventory.currentWeight + card.weight <=
-                  me.inventory.carryLimit);
-
-            return (
-              <button
-                key={`${lootId}_${idx}`}
-                type="button"
-                disabled={!canBuy}
-                onClick={() => {
-                  if (canBuy) {
-                    onAction({ type: 'SHOP_BUY', lootId: card.id });
-                  }
-                }}
-                title={`${card.name} (${card.capValue} кр, вес ${card.weight}) — ${card.description}`}
-                className={`relative w-[68px] h-[90px] parchment-card rounded-md p-1.5 flex flex-col justify-between text-left transition-transform duration-200 origin-top-right hover:scale-[1.75] hover:z-50 ${
-                  canBuy
-                    ? 'cursor-pointer ring-2 ring-[#7cf05e]'
-                    : 'cursor-default opacity-90'
-                }`}
-              >
-                <div className="flex items-center justify-between gap-0.5">
-                  <AssetArtwork
-                    kind="loot"
-                    id={card.id}
-                    label={card.name}
-                    category={card.category}
-                    className="w-6 h-6 rounded border border-[#9c8057] bg-[#dfcfb0] p-0.5 shrink-0"
-                  />
-                  <span className="px-1 py-0.5 rounded-full bg-[#241c14] text-[#f7d47c] text-[8px] font-bold inline-flex items-center gap-0.5">
-                    <NukaCapSvg className="w-2.5 h-2.5" />
-                    {card.capValue}
-                  </span>
-                </div>
-
-                <div className="font-serif font-bold text-[8px] leading-tight text-[#241c14] line-clamp-2">
-                  {card.name}
-                </div>
-
-                <div className="flex items-center gap-0.5 text-[7px] font-bold">
-                  {card.rerollStats.slice(0, 2).map((st) => (
-                    <span
-                      key={st}
-                      className="px-1 rounded bg-[#241c14] text-[#e7b53b]"
-                    >
-                      {st}
-                    </span>
-                  ))}
-                  {card.armorValue > 0 && (
-                    <span className="px-1 rounded bg-[#274c6b] text-white">
-                      🛡{card.armorValue}
-                    </span>
-                  )}
-                  {card.weaponStats && (
-                    <span className="px-1 rounded bg-[#8b2822] text-white flex items-center">
-                      <Swords className="w-2 h-2" />
-                      {card.weaponStats.maxRange}
-                    </span>
-                  )}
-                </div>
-              </button>
-            );
-          })}
+        <div className="hidden md:block">
+          <ShopRow game={game} me={me} lootById={lootById} canTrade={canTrade} onAction={onAction} />
         </div>
       </header>
 
-      {/* Transient Rule Error / Faction Phase Toast */}
-      {(errorBanner ||
-        (game.lastFactionPhaseSummary &&
-          game.lastFactionPhaseSummary.round > dismissedFactionRound)) && (
-        <div className="fixed top-[106px] left-1/2 -translate-x-1/2 z-40 flex flex-col items-center gap-1.5 max-w-md w-full px-3 pointer-events-none">
-          {errorBanner && (
-            <div className="pointer-events-auto parchment-card border-[#9c231c] bg-[#fae8e6] text-[#57120e] px-3 py-1.5 text-xs font-bold rounded-full shadow-lg">
-              {errorBanner}
-            </div>
-          )}
+      {/* Hover info + toasts */}
+      <div className="pointer-events-none fixed left-1/2 top-[92px] z-30 flex w-full max-w-lg -translate-x-1/2 flex-col items-center gap-1.5 px-3 xl:top-[100px]">
+        {showError && (
+          <div className="pointer-events-auto flex items-center gap-2 rounded-full border-2 border-[#9c231c] bg-[#fae8e6] px-3 py-1.5 text-xs font-bold text-[#57120e] shadow-lg animate-shake">
+            {errorBanner}
+            <button type="button" onClick={() => setDismissedError(errorBanner)}>
+              <X className="h-3 w-3" />
+            </button>
+          </div>
+        )}
+        {factionSummary && (
+          <div className="pointer-events-auto player-mat flex max-w-full items-center gap-2 rounded-full px-3 py-1 text-[11px] animate-pop-in">
+            <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#8b5e1a]" />
+            <span className="truncate font-bold">{factionSummary.details[0] ?? `Фаза фракций (раунд ${factionSummary.round})`}</span>
+            <button type="button" onClick={() => setDismissedFactionRound(factionSummary.round)} className="text-[#5b4b38] hover:text-[#241c14]">
+              <X className="h-3 w-3" />
+            </button>
+          </div>
+        )}
+        <HoverInfo tile={hoveredTile} aff={hoveredKey ? affordances[hoveredKey] : undefined} enemy={hoveredEnemy} />
+      </div>
 
-          {game.lastFactionPhaseSummary &&
-            game.lastFactionPhaseSummary.round > dismissedFactionRound && (
-              <div className="pointer-events-auto parchment-card rounded-full px-3 py-1 text-[11px] flex items-center gap-2 shadow-lg">
-                <Sparkles className="w-3.5 h-3.5 text-[#8b5e1a] shrink-0" />
-                <span className="truncate font-bold text-[#241c14]">
-                  {game.lastFactionPhaseSummary.details[0] ??
-                    `Фаза фракций (Р.${game.lastFactionPhaseSummary.round})`}
-                </span>
-                <button
-                  type="button"
-                  onClick={() =>
-                    setDismissedFactionRound(game.lastFactionPhaseSummary!.round)
-                  }
-                  className="text-[#5b4b38] hover:text-[#241c14]"
-                >
-                  <X className="w-3 h-3" />
-                </button>
-              </div>
-            )}
+      {/* Camera controls */}
+      <div className="fixed right-3 top-1/2 z-20 -translate-y-1/2">
+        <CameraControls onCommand={sendCamera} />
+      </div>
+
+      {/* 3. BOTTOM HUD */}
+      <footer className="pointer-events-none fixed inset-x-3 bottom-2.5 z-30 flex items-end justify-between gap-2">
+        <div className="shrink-0">{me && <PlayerBoard game={game} player={me} isMyTurn={isMyTurn} onAction={onAction} />}</div>
+        <div className="hidden min-w-0 flex-1 items-end justify-center lg:flex">
+          {me && <CardHand game={game} player={me} questsById={questsById} tilesById={tilesById} isMyTurn={isMyTurn} canTrade={canTrade} onAction={onAction} />}
         </div>
-      )}
-
-      {/* 3. BOTTOM HUD: SURVIVOR PLAQUE (LEFT) + CARD FAN (CENTER) + ENCOUNTER DECKS (RIGHT) */}
-      <footer className="pointer-events-none fixed bottom-2.5 inset-x-3 z-30 flex items-end justify-between gap-2">
-        {/* Bottom-Left: Compact Survivor Dashboard */}
-        <div className="shrink-0">
-          {me && (
-            <CharacterSheet
-              game={game}
-              player={me}
-              isMyTurn={isMyTurn}
-              moveMode={moveMode}
-              onToggleMoveMode={() => setMoveMode((m) => !m)}
-              onAction={onAction}
-            />
-          )}
-        </div>
-
-        {/* Bottom-Center: Hearthstone / TTS Style Fanned Hand & Open Quests */}
-        <div className="hidden lg:flex items-end justify-center flex-1 min-w-0">
-          {me && (
-            <CardFan
-              game={game}
-              player={me}
-              questsById={questsById}
-              tilesById={tilesById}
-              isMyTurn={isMyTurn}
-              canTrade={canTrade}
-              onAction={onAction}
-            />
-          )}
-        </div>
-
-        {/* Bottom-Right: Clickable Encounter Deck Stack */}
-        <div className="shrink-0">
-          <ActionBar
-            game={game}
-            currentPlayerId={currentPlayerId}
-            onAction={onAction}
-          />
+        <div className="hidden shrink-0 sm:block">
+          <DeckStacks game={game} currentPlayerId={currentPlayerId} isMyTurn={isMyTurn} onAction={onAction} />
         </div>
       </footer>
 
-      {/* Mobile / Narrow-Screen Compact Card Fan Bar */}
+      {/* Narrow screens: compact hand above the player mat */}
       {me && (
-        <div className="lg:hidden pointer-events-none fixed bottom-[188px] inset-x-2 z-20 flex justify-center overflow-x-auto">
-          <CardFan
-            game={game}
-            player={me}
-            questsById={questsById}
-            tilesById={tilesById}
-            isMyTurn={isMyTurn}
-            canTrade={canTrade}
-            onAction={onAction}
-          />
+        <div className="pointer-events-none fixed inset-x-2 bottom-[250px] z-20 flex justify-center overflow-x-auto lg:hidden">
+          <CardHand compact game={game} player={me} questsById={questsById} tilesById={tilesById} isMyTurn={isMyTurn} canTrade={canTrade} onAction={onAction} />
         </div>
       )}
 
-      {/* 4. POPUP MODALS OVER TABLETOP */}
+      <TurnBanner events={events} currentPlayerId={currentPlayerId} />
+
+      {/* 4. MODALS */}
       {game.activeCombat && (
         <CombatModal
           combat={game.activeCombat}
-          isMyTurn={isMyTurn}
+          attackerName={game.players[game.activeCombat.attackerPlayerId]?.nickname ?? '—'}
+          isMyTurn={Boolean(currentPlayerId && game.activePlayerId === currentPlayerId)}
           onAction={onAction}
         />
       )}
-
       {game.activeEncounter && (
         <QuestModal
           encounter={game.activeEncounter}
           activePlayer={activePlayer}
-          isMyTurn={isMyTurn}
+          isMyTurn={Boolean(currentPlayerId && game.activePlayerId === currentPlayerId)}
           onAction={onAction}
         />
       )}
-
       {game.winner && (
-        <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="parchment-card rounded-2xl max-w-md w-full p-6 text-center space-y-4">
-            <Skull className="w-12 h-12 text-[#8b5e1a] mx-auto" />
-            <h2 className="text-2xl font-serif font-bold uppercase text-[#241c14]">
-              {game.winner.type === 'coop_victory'
-                ? 'Победа команды!'
-                : game.winner.type === 'coop_defeat'
-                  ? 'Поражение'
-                  : 'Партия завершена'}
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
+          <div className="card-face w-full max-w-md rounded-2xl p-6 text-center animate-pop-in" style={{ borderWidth: 5 }}>
+            {game.winner.type === 'coop_defeat' ? <Skull className="mx-auto h-14 w-14 text-[#8b2822]" /> : <Trophy className="mx-auto h-14 w-14 text-[#c98a1e]" />}
+            <h2 className="mt-2 font-serif text-2xl font-bold uppercase">
+              {game.winner.type === 'coop_victory' ? 'Победа команды!' : game.winner.type === 'coop_defeat' ? 'Поражение' : 'Партия завершена'}
             </h2>
-            <p className="text-sm font-serif text-[#4e3f2d]">{game.winner.reason}</p>
+            <p className="mt-2 font-serif text-sm text-[#4e3f2d]">{game.winner.reason}</p>
+            <div className="mt-3 flex flex-wrap justify-center gap-1.5">
+              {game.winner.winnerPlayerIds.map((pid) => (
+                <span key={pid} className="rounded-full bg-[#274c6b] px-3 py-1 text-xs font-bold text-white">
+                  {game.players[pid]?.nickname ?? pid}
+                </span>
+              ))}
+            </div>
             {isHost && (
-              <button
-                type="button"
-                onClick={onReturnToLobby}
-                className="px-6 py-2.5 rounded-lg bg-[#274c6b] text-white font-display font-bold uppercase text-xs shadow hover:brightness-110"
-              >
+              <button type="button" onClick={onReturnToLobby} className="brass-btn mt-5 rounded-lg px-6 py-2.5 font-display text-xs font-bold uppercase">
                 В лобби
               </button>
             )}
