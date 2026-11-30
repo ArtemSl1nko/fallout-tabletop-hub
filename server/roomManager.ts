@@ -38,6 +38,11 @@ interface SocketBinding {
 }
 
 function resolvePersistenceDir(): string {
+  if (process.env.PERSISTENCE_DIR) {
+    const dir = path.resolve(process.env.PERSISTENCE_DIR);
+    fs.mkdirSync(dir, { recursive: true });
+    return dir;
+  }
   const candidates = [
     path.resolve(__dirname, 'persistence/rooms'),
     path.resolve(__dirname, '../persistence/rooms'),
