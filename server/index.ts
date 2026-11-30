@@ -12,6 +12,7 @@ import { loadGameDataCatalog } from './dataLoader';
 import { RoomManager } from './roomManager';
 
 const PORT = Number(process.env.PORT) || 3001;
+const HOST = process.env.HOST || '0.0.0.0';
 
 const catalog = loadGameDataCatalog();
 const roomManager = new RoomManager(catalog);
@@ -244,7 +245,7 @@ setInterval(() => {
   }
 }, 1000);
 
-server.listen(PORT, () => {
+server.listen(PORT, HOST, () => {
   console.log(
     `[Vault-Tec Server] Running on port ${PORT} | Scenarios: ${catalog.scenarios.length} | Characters: ${catalog.characters.length}`
   );
